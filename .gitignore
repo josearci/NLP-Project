@@ -1,0 +1,17 @@
+# Archivos que no se suben al repo
+datos.zip
+deliverables/datos.zip
+*.zip.part
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+cuadernos_ejecutados/
+models/base/
+paper/*.aux
+paper/*.log
+paper/*.bbl
+paper/*.blg
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.out

@@ -1,0 +1,29 @@
+\subsection{Dónde se pierden los aciertos}
+Cuando separamos el veredicto de la evidencia, la mejora del sistema moderno se ve de otra forma: 14 de sus 15 aciertos netos adicionales vienen de los casos NEI, donde no se exige evidencia. El moderno acertó 18 de los 27 NEI y el clásico solo cuatro. Entre las 67 afirmaciones apoyadas, la mejora estricta fue de un solo caso, y ninguno de los dos sistemas acertó una refutación con su grupo completo, aunque el clásico predijo correctamente 24 de las 73 etiquetas REFUTES y el moderno 34 (Tabla~\ref{tab:desglosefinal}).
+
+\begin{table}[ht]
+\centering\small
+\caption{Aciertos por clase sobre 167 afirmaciones adjudicadas. Cada par presenta clásico/moderno. Para NEI el criterio estricto requiere únicamente el veredicto.}
+\label{tab:desglosefinal}
+\begin{tabular}{lrrrr}
+\hline
+Clase & Casos & Etiqueta & Grupo completo & FEVER \\
+\hline
+SUPPORTS & 67 & 49/34 & 3/4 & 3/4 \\
+REFUTES  & 73 & 24/34 & 0/1 & 0/0 \\
+NEI      & 27 & 4/18  & --  & 4/18 \\
+\hline
+\end{tabular}
+\end{table}
+
+La razón principal está en el índice. Solo 6 de las 140 afirmaciones verificables tenían en el índice las revisiones de todas las páginas de al menos un grupo adjudicado. En las demás, ningún selector ni verificador podía completar la evidencia, por bueno que fuera. Esos seis grupos sí llegaron al conjunto de oraciones candidatas de R3, y entre las cinco primeras el selector léxico conservó tres y BGE cinco. El recall medio de páginas de R3 fue de 0,046 a cinco y de 0,050 a cincuenta, con MAP y MRR a cincuenta de 0,046 y 0,054. En oraciones, el recall medio a cinco subió de 0,029 a 0,039.
+
+\subsection{Efecto de suministrar la evidencia adjudicada}
+Para separar el error del verificador de lo que se pierde en la búsqueda, les dimos a todos los modelos un grupo de referencia completo en las 140 afirmaciones verificables. Elegimos el grupo más corto, desempatando por clave, y completamos hasta cinco oraciones con los candidatos de R3 y BGE. Las 27 afirmaciones NEI mantuvieron el contexto recuperado por ese mismo sistema. Los 140 grupos, junto con su afirmación, cupieron dentro del límite de 256 tokens de M4; el más largo necesitó 160.
+
+Con la evidencia correcta, el macro-F1 de M4 en los 167 casos pasó de 0,509 a 0,777. En las mismas condiciones, M2 equiparado subió de 0,425 a 0,531 y M3 con GloVe de 0,350 a 0,382; los tres se entrenaron con los mismos 1.536 ejemplos. M2 con todo el conjunto disponible pasó de 0,454 a 0,541. La brecha de M4 es la medida más clara de cuánto desempeño se pierde por depender de la recuperación en esta muestra. Como el contexto se eligió usando las etiquetas adjudicadas, este resultado es un diagnóstico y no una evaluación del sistema.
+
+\subsection{Confianza, cobertura y comparación temporal}
+En los 167 casos, el error esperado de calibración con diez intervalos de igual ancho fue de 0,205 para el clásico y de 0,303 para el moderno; el modelo con más aciertos es también el que peor estima su propia confianza. Con los 88 casos de calibración resueltos elegimos, para cada sistema por separado, un umbral que conservara al menos el 80\% de los veredictos. En evaluación, el umbral del clásico conservó 132 de 167 con 63 etiquetas incorrectas, y el del moderno conservó 138 con 68 errores. La abstención se aplicó después de predecir, y el cálculo principal de FEVER siempre incluyó las 167 afirmaciones.
+
+Sobre las mismas 167 afirmaciones adjudicadas en ambos años, 128 mantuvieron la etiqueta histórica y 39 cambiaron. De los 52 casos que en 2017 eran NEI, 17 quedaron refutados, 13 apoyados y 22 siguieron siendo NEI. M2 obtuvo 57 aciertos estrictos sobre la versión histórica y siete sobre la actualizada; M4 obtuvo 74 y 22. Esta caída no se debe solo al paso del tiempo. En 2017 los sistemas buscaban por títulos y solapamiento de términos en la Wikipedia distribuida con FEVER, mientras que en 2026 consultaron un índice parcial y las referencias se adjudicaron sobre un corpus mucho más amplio. La comparación refleja, entonces, el cambio conjunto en cobertura, recuperación y anotación.

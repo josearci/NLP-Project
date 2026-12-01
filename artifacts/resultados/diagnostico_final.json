@@ -1,0 +1,2282 @@
+{
+  "sistemas": {
+    "R3_lexico_M2": {
+      "por_clase": {
+        "SUPPORTS": {
+          "n": 67,
+          "etiqueta": 49,
+          "grupo_completo": 3,
+          "fever": 3
+        },
+        "REFUTES": {
+          "n": 73,
+          "etiqueta": 24,
+          "grupo_completo": 0,
+          "fever": 0
+        },
+        "NOT ENOUGH INFO": {
+          "n": 27,
+          "etiqueta": 4,
+          "fever": 4
+        }
+      },
+      "errores": [
+        {
+          "claim_id": 455,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 1989,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 3119,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 5137,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 5378,
+          "gold": "NOT ENOUGH INFO",
+          "predicha": "SUPPORTS",
+          "grupo_completo": null,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 5974,
+          "gold": "NOT ENOUGH INFO",
+          "predicha": "SUPPORTS",
+          "grupo_completo": null,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 6507,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 7286,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 11237,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 11620,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 11656,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 13079,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 13875,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 16420,
+          "gold": "NOT ENOUGH INFO",
+          "predicha": "SUPPORTS",
+          "grupo_completo": null,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 17452,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 18496,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 21959,
+          "gold": "NOT ENOUGH INFO",
+          "predicha": "SUPPORTS",
+          "grupo_completo": null,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 22255,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 27301,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 32984,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 36501,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 37234,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 41947,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 43314,
+          "gold": "NOT ENOUGH INFO",
+          "predicha": "SUPPORTS",
+          "grupo_completo": null,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 43478,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 45192,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 45218,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 47210,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 50038,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 50061,
+          "gold": "NOT ENOUGH INFO",
+          "predicha": "SUPPORTS",
+          "grupo_completo": null,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 50819,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 51323,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 52039,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 53662,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 57246,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 57895,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 63056,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 64237,
+          "gold": "NOT ENOUGH INFO",
+          "predicha": "SUPPORTS",
+          "grupo_completo": null,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 64519,
+          "gold": "NOT ENOUGH INFO",
+          "predicha": "SUPPORTS",
+          "grupo_completo": null,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 64784,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 65331,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 69722,
+          "gold": "NOT ENOUGH INFO",
+          "predicha": "SUPPORTS",
+          "grupo_completo": null,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 72332,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 74231,
+          "gold": "NOT ENOUGH INFO",
+          "predicha": "REFUTES",
+          "grupo_completo": null,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 75021,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 76348,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 76795,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 78232,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 79276,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 80984,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 82396,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 85923,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 87405,
+          "gold": "NOT ENOUGH INFO",
+          "predicha": "SUPPORTS",
+          "grupo_completo": null,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 93624,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 95876,
+          "gold": "NOT ENOUGH INFO",
+          "predicha": "SUPPORTS",
+          "grupo_completo": null,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 96470,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 97299,
+          "gold": "NOT ENOUGH INFO",
+          "predicha": "REFUTES",
+          "grupo_completo": null,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 97477,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 99007,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 99495,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 100782,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 103757,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 103941,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 104922,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 110429,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 110585,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 111030,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 111474,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 112782,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 116125,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 119989,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 120119,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 120644,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 120836,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 120873,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 122615,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 126026,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 126157,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 126590,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 127957,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 128837,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 129063,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 131072,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 131129,
+          "gold": "NOT ENOUGH INFO",
+          "predicha": "SUPPORTS",
+          "grupo_completo": null,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 133184,
+          "gold": "NOT ENOUGH INFO",
+          "predicha": "SUPPORTS",
+          "grupo_completo": null,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 133840,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 136841,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 137963,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 141466,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 142317,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 143028,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 148583,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 148642,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 149296,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 149906,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 150920,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 152680,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 154859,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 155180,
+          "gold": "NOT ENOUGH INFO",
+          "predicha": "SUPPORTS",
+          "grupo_completo": null,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 155899,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 161234,
+          "gold": "NOT ENOUGH INFO",
+          "predicha": "REFUTES",
+          "grupo_completo": null,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 161710,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 161771,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 162837,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 163810,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 163983,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 164643,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 165909,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 169032,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 172309,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 173141,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 173724,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 174029,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 175488,
+          "gold": "NOT ENOUGH INFO",
+          "predicha": "SUPPORTS",
+          "grupo_completo": null,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 175662,
+          "gold": "NOT ENOUGH INFO",
+          "predicha": "SUPPORTS",
+          "grupo_completo": null,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 178217,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 178223,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 178892,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 181187,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 182050,
+          "gold": "NOT ENOUGH INFO",
+          "predicha": "SUPPORTS",
+          "grupo_completo": null,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 182278,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 182913,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 184421,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 186611,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 186875,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 187209,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 188645,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 188888,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 189879,
+          "gold": "NOT ENOUGH INFO",
+          "predicha": "SUPPORTS",
+          "grupo_completo": null,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 191443,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 193400,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 194367,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 194450,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 196970,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 200394,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 201391,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 201459,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 202054,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 202317,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 202752,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 202990,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 204356,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 204457,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 204646,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 204652,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 205086,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 205114,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 205748,
+          "gold": "NOT ENOUGH INFO",
+          "predicha": "SUPPORTS",
+          "grupo_completo": null,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 208151,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 209110,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 209858,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 211017,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 214268,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 219130,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 219203,
+          "gold": "NOT ENOUGH INFO",
+          "predicha": "SUPPORTS",
+          "grupo_completo": null,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 219694,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 223214,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 223349,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 224192,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 228573,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        }
+      ]
+    },
+    "R3_bge_M4_orden": {
+      "por_clase": {
+        "SUPPORTS": {
+          "n": 67,
+          "etiqueta": 34,
+          "grupo_completo": 4,
+          "fever": 4
+        },
+        "REFUTES": {
+          "n": 73,
+          "etiqueta": 34,
+          "grupo_completo": 1,
+          "fever": 0
+        },
+        "NOT ENOUGH INFO": {
+          "n": 27,
+          "etiqueta": 18,
+          "fever": 18
+        }
+      },
+      "errores": [
+        {
+          "claim_id": 455,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 1989,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 3119,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 5137,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 6507,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 7286,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 11237,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 11620,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 11656,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 13079,
+          "gold": "SUPPORTS",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 13875,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 17452,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 18496,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 22255,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 27301,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 32984,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 36501,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 37234,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 41947,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 43478,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 45192,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 45218,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 50038,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 50819,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 51323,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 52039,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 53662,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 57246,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 57895,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 63056,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 64519,
+          "gold": "NOT ENOUGH INFO",
+          "predicha": "REFUTES",
+          "grupo_completo": null,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 64784,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 65331,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 69722,
+          "gold": "NOT ENOUGH INFO",
+          "predicha": "SUPPORTS",
+          "grupo_completo": null,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 72332,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 75021,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 76348,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 76795,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 78232,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 79276,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 80984,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 82396,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 85923,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 87405,
+          "gold": "NOT ENOUGH INFO",
+          "predicha": "REFUTES",
+          "grupo_completo": null,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 93624,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 95876,
+          "gold": "NOT ENOUGH INFO",
+          "predicha": "REFUTES",
+          "grupo_completo": null,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 96470,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 97299,
+          "gold": "NOT ENOUGH INFO",
+          "predicha": "REFUTES",
+          "grupo_completo": null,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 97477,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 99007,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 99495,
+          "gold": "SUPPORTS",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 100782,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 103757,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 103941,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 104922,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 110429,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 110585,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 111030,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 111474,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 112782,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 116125,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 119989,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 120119,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 120644,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 120836,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 120873,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 122615,
+          "gold": "SUPPORTS",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 126026,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 126157,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 126590,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 127957,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 128837,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 129063,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 131072,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 131740,
+          "gold": "NOT ENOUGH INFO",
+          "predicha": "SUPPORTS",
+          "grupo_completo": null,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 133184,
+          "gold": "NOT ENOUGH INFO",
+          "predicha": "SUPPORTS",
+          "grupo_completo": null,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 133840,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 136841,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 137963,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 141466,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 142317,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 143028,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 148583,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 148642,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 149296,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 149906,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 150920,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 152680,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 154859,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 155899,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 161234,
+          "gold": "NOT ENOUGH INFO",
+          "predicha": "SUPPORTS",
+          "grupo_completo": null,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 161710,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 161771,
+          "gold": "SUPPORTS",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 162837,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 163810,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 163983,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 164643,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 165909,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 169032,
+          "gold": "SUPPORTS",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 172309,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 173141,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 173724,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 174029,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 178217,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 178223,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 178892,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 181187,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 182050,
+          "gold": "NOT ENOUGH INFO",
+          "predicha": "REFUTES",
+          "grupo_completo": null,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 182278,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 182913,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 184421,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 186611,
+          "gold": "SUPPORTS",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 186875,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 187209,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 188645,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 188888,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 191443,
+          "gold": "SUPPORTS",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 193400,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 194367,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 194450,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 196970,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 200394,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 201391,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 201459,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 202054,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 202317,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 202752,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 202990,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 204356,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": true,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 204457,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 204646,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 204652,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 205086,
+          "gold": "REFUTES",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 205114,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 208151,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 209110,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 209858,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 211017,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 214268,
+          "gold": "REFUTES",
+          "predicha": "REFUTES",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 219130,
+          "gold": "SUPPORTS",
+          "predicha": "SUPPORTS",
+          "grupo_completo": false,
+          "etiqueta_correcta": true
+        },
+        {
+          "claim_id": 219694,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 223214,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 223349,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 224192,
+          "gold": "REFUTES",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        },
+        {
+          "claim_id": 228573,
+          "gold": "SUPPORTS",
+          "predicha": "NOT ENOUGH INFO",
+          "grupo_completo": false,
+          "etiqueta_correcta": false
+        }
+      ]
+    }
+  },
+  "recuperacion": {
+    "R1_lexico": {
+      "n_verificables": 140,
+      "Recall@5": 0.02142857142857143,
+      "MRR@5": 0.01130952380952381,
+      "MAP@5": 0.01130952380952381,
+      "Recall@10": 0.02142857142857143,
+      "MRR@10": 0.01130952380952381,
+      "MAP@10": 0.01130952380952381,
+      "Recall@20": 0.02142857142857143,
+      "MRR@20": 0.01130952380952381,
+      "MAP@20": 0.01130952380952381,
+      "Recall@50": 0.03214285714285714,
+      "MRR@50": 0.011778388278388278,
+      "MAP@50": 0.011686813186813185,
+      "Precision_oraciones@5": 0.002857142857142857,
+      "Recall_oraciones@5": 0.014285714285714285,
+      "Grupo_completo@5": 0.014285714285714285
+    },
+    "R2_lexico": {
+      "n_verificables": 140,
+      "Recall@5": 0.039285714285714285,
+      "MRR@5": 0.039285714285714285,
+      "MAP@5": 0.03571428571428571,
+      "Recall@10": 0.05,
+      "MRR@10": 0.041020408163265305,
+      "MAP@10": 0.03747448979591837,
+      "Recall@20": 0.05,
+      "MRR@20": 0.041020408163265305,
+      "MAP@20": 0.03747448979591837,
+      "Recall@50": 0.05,
+      "MRR@50": 0.041020408163265305,
+      "MAP@50": 0.03747448979591837,
+      "Precision_oraciones@5": 0.007142857142857143,
+      "Recall_oraciones@5": 0.02857142857142857,
+      "Grupo_completo@5": 0.02142857142857143
+    },
+    "R3_lexico": {
+      "n_verificables": 140,
+      "Recall@5": 0.04642857142857143,
+      "MRR@5": 0.05357142857142857,
+      "MAP@5": 0.044642857142857144,
+      "Recall@10": 0.05,
+      "MRR@10": 0.05357142857142857,
+      "MAP@10": 0.045535714285714284,
+      "Recall@20": 0.05,
+      "MRR@20": 0.05357142857142857,
+      "MAP@20": 0.045535714285714284,
+      "Recall@50": 0.05,
+      "MRR@50": 0.05357142857142857,
+      "MAP@50": 0.045535714285714284,
+      "Precision_oraciones@5": 0.007142857142857143,
+      "Recall_oraciones@5": 0.02857142857142857,
+      "Grupo_completo@5": 0.02142857142857143
+    },
+    "R2_bge": {
+      "n_verificables": 140,
+      "Recall@5": 0.039285714285714285,
+      "MRR@5": 0.039285714285714285,
+      "MAP@5": 0.03571428571428571,
+      "Recall@10": 0.05,
+      "MRR@10": 0.041020408163265305,
+      "MAP@10": 0.03747448979591837,
+      "Recall@20": 0.05,
+      "MRR@20": 0.041020408163265305,
+      "MAP@20": 0.03747448979591837,
+      "Recall@50": 0.05,
+      "MRR@50": 0.041020408163265305,
+      "MAP@50": 0.03747448979591837,
+      "Precision_oraciones@5": 0.008571428571428572,
+      "Recall_oraciones@5": 0.039285714285714285,
+      "Grupo_completo@5": 0.03571428571428571
+    },
+    "R3_bge": {
+      "n_verificables": 140,
+      "Recall@5": 0.04642857142857143,
+      "MRR@5": 0.05357142857142857,
+      "MAP@5": 0.044642857142857144,
+      "Recall@10": 0.05,
+      "MRR@10": 0.05357142857142857,
+      "MAP@10": 0.045535714285714284,
+      "Recall@20": 0.05,
+      "MRR@20": 0.05357142857142857,
+      "MAP@20": 0.045535714285714284,
+      "Recall@50": 0.05,
+      "MRR@50": 0.05357142857142857,
+      "MAP@50": 0.045535714285714284,
+      "Precision_oraciones@5": 0.008571428571428572,
+      "Recall_oraciones@5": 0.039285714285714285,
+      "Grupo_completo@5": 0.03571428571428571
+    }
+  },
+  "limites": {
+    "n": 140,
+    "grupo_con_paginas_en_indice": 6,
+    "grupo_en_pool_R3": 6
+  }
+}

@@ -1,0 +1,26 @@
+\subsection{Segmentación y reproducibilidad de las referencias}
+La posición de una oración solo tiene sentido si se sabe qué cuenta como oración, así que fijamos esas reglas desde el principio. El extractor elimina del wikitext los comentarios HTML, las referencias y las plantillas. Con las plantillas retira primero las que no contienen otras llaves y repite el proceso hasta que no haya cambios o hasta completar treinta pasadas. Del texto de los enlaces internos se queda con la parte visible. Luego recorre los párrafos en orden y se detiene al llegar a secciones de referencias, bibliografía, enlaces externos, lecturas complementarias o temas relacionados. Las listas, las tablas y los encabezados no cuentan como prosa elegible.
+
+Dentro de cada línea, consideramos un posible corte después de un punto, un signo de interrogación o uno de exclamación, cuando van seguidos de un espacio y de una mayúscula o una comilla de apertura. Solo se admiten unidades de entre 18 y 1.600 caracteres que terminen en puntuación, y la numeración empieza en cero después de aplicar estos filtros. Con estas reglas cualquiera puede reconstruir una clave a partir del XML, pero también aparecen dos problemas. Una abreviatura seguida de mayúscula puede partir una oración donde no corresponde, y un hecho que aparece en una lista puede perderse por completo. Por eso la cobertura real de prosa no se puede estimar contando bytes del volcado ni páginas en disco.
+
+Una filmografía en forma de tabla ilustra bien el problema: puede ser el único lugar donde aparece que un actor participó en una obra concreta. Una persona que lee la página reconoce ese vínculo sin dificultad, pero la evaluación necesita una oración que el segmentador pueda volver a producir. En esos casos buscamos revisiones de la película, de la persona o de fuentes relacionadas que expresaran la relación en prosa. Si otra fuente reformula el mismo hecho, su clave también puede formar un grupo suficiente. El protocolo admite varios grupos por afirmación, aunque es imposible encontrar todas las maneras en que se puede expresar un hecho.
+
+\subsection{Diagnóstico de recuperación por etapa}
+Sea $R_i$ el conjunto de páginas que aparecen en los grupos aceptados de una afirmación verificable, y $D_{ik}$ los primeros $k$ documentos recuperados. Medimos
+\[
+  \mathrm{Recall}_i(k)=\frac{|R_i\cap D_{ik}|}{|R_i|}.
+\]
+Esta medida cuenta cada página una vez, aunque se necesiten varias oraciones de ella. El recíproco de la posición de la primera página relevante distingue entre encontrar el primer documento útil en la posición 1 o en la 10. La precisión promedio a corte $k$ tiene en cuenta también las posiciones de las demás páginas relevantes y divide por el total de páginas aceptadas. Calculamos los tres diagnósticos en los cortes 5, 10, 20 y 50, y cuando no se recupera nada el caso vale cero y se mantiene en el promedio.
+
+Para la selección de oraciones usamos las primeras cinco claves distintas. La precisión es la fracción de claves devueltas que aparece en alguna justificación, y la recuperación divide las coincidencias por el total de claves de referencia distintas. El criterio estricto funciona diferente: solo pide que haya un grupo válido completo. Por eso, cuando hay dos justificaciones alternativas, un sistema puede tener puntaje estricto perfecto recuperando menos de la mitad de las oraciones anotadas. Y al revés, puede recuperar pedazos de dos grupos sin completar ninguno. Estas medidas responden preguntas distintas y no se deben comparar entre sí.
+
+En la referencia de 2026, cada página se identifica con un entero y cada cita incluye además la revisión. Antes de puntuar una predicción, el evaluador comprueba que ambos registros correspondan al mismo ID y al mismo volcado, y detecta referencias con versiones incompatibles o grupos vacíos en clases verificables. Si recibe más de cinco claves, conserva las primeras cinco distintas. Así, repetir una oración no da ninguna ventaja ni se salta el límite de cinco oraciones del formato.
+
+\subsection{Qué incertidumbre captura la comparación}
+Para cada caso adjudicado tenemos dos indicadores binarios: $C_i$ para el sistema clásico y $M_i$ para el moderno. La diferencia de puntaje es
+\[
+  \widehat\Delta=\frac{n_{01}-n_{10}}{n},
+\]
+donde $n_{01}$ cuenta los aciertos que solo tuvo el moderno y $n_{10}$ los que solo tuvo el clásico. Los casos en que ambos aciertan o ambos fallan entran en el denominador pero se cancelan en el numerador. Por eso dos sistemas pueden empatar aunque discrepen en muchos casos, y conviene reportar las dos discordancias junto al intervalo. Cuando hay pocas discordancias, además, la distribución del remuestreo es discreta y puede repetir varios valores.
+
+El intervalo por remuestreo describe cuánto variaría la diferencia si volviéramos a seleccionar afirmaciones de la misma muestra, con los mismos pesos y la misma adjudicación. No captura otras fuentes de incertidumbre, como cambiar el tamaño del índice, usar otra fecha del volcado o repetir la anotación con revisores humanos. Las exclusiones por ambigüedad también pueden dejar una reserva final más fácil o más difícil que la inicial. Por eso, al reportar porcentajes, damos tanto los totales originales como los que quedaron después de adjudicar.

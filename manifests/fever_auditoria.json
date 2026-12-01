@@ -1,0 +1,56 @@
+{
+  "duplicados_con_etiqueta_distinta": {
+    "shared_task_dev.jsonl": 60,
+    "train.jsonl": 1037
+  },
+  "duplicados_texto": {
+    "shared_task_dev.jsonl -> shared_task_dev.jsonl": 403,
+    "train.jsonl -> shared_task_dev.jsonl": 3,
+    "train.jsonl -> train.jsonl": 9932
+  },
+  "fuentes": {
+    "shared_task_dev.jsonl": {
+      "n": 19998,
+      "sha256": "e89865bfe1b4dd054e03dd57d7241a6fde24862905f31117cf0cd719f7c78df7",
+      "url": "https://fever.ai/download/fever/shared_task_dev.jsonl"
+    },
+    "train.jsonl": {
+      "n": 145449,
+      "sha256": "eba7e8f87076753f8494718b9a857827af7bf73e76c9e4b75420207d26e588b6",
+      "url": "https://fever.ai/download/fever/train.jsonl"
+    }
+  },
+  "mayor_componente_train": 76314,
+  "numpy": "2.0.2",
+  "paginas_compartidas": {
+    "calibration / evaluation": 27,
+    "train / calibration": 41,
+    "train / evaluation": 88,
+    "train / validation": 0,
+    "validation / calibration": 2,
+    "validation / evaluation": 7
+  },
+  "particiones": {
+    "calibration": {
+      "NOT ENOUGH INFO": 66,
+      "REFUTES": 67,
+      "SUPPORTS": 67
+    },
+    "evaluation": {
+      "NOT ENOUGH INFO": 134,
+      "REFUTES": 133,
+      "SUPPORTS": 133
+    },
+    "train": {
+      "NOT ENOUGH INFO": 30220,
+      "REFUTES": 25249,
+      "SUPPORTS": 66401
+    },
+    "validation": {
+      "NOT ENOUGH INFO": 3358,
+      "REFUTES": 2913,
+      "SUPPORTS": 7376
+    }
+  },
+  "semilla": 42
+}

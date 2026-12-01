@@ -1,0 +1,18 @@
+# Python 3.12; versiones de la corrida local de inferencia.
+numpy==2.4.6
+scipy==1.15.3
+scikit-learn==1.6.1
+joblib==1.5.2
+torch==2.15.0
+transformers==4.57.6
+tokenizers==0.22.2
+huggingface-hub==0.36.2
+safetensors==0.8.0
+sentencepiece==0.2.3
+protobuf==6.33.6
+requests==2.34.2
+nbformat>=5.10,<6
+nbconvert>=7.16,<8
+ipykernel>=6.29,<8
+reportlab==4.4.9
+matplotlib>=3.8

@@ -1,0 +1,43 @@
+{
+  "clasico": "R3_lexico_M2",
+  "moderno": "R3_bge_M4_orden",
+  "tabla": {
+    "R1_lexico_M2": {
+      "aciertos": 4,
+      "fever": 0.045454545454545456,
+      "segundos": 8.506306375
+    },
+    "R2_lexico_M2": {
+      "aciertos": 6,
+      "fever": 0.06818181818181818,
+      "segundos": 26.729639332999998
+    },
+    "R3_lexico_M2": {
+      "aciertos": 7,
+      "fever": 0.07954545454545454,
+      "segundos": 27.220179291
+    }
+  },
+  "cobertura": {
+    "total": 100,
+    "resueltos": 88,
+    "motivos_exclusion": {
+      "El artículo menciona un centro de llamadas; «help centers» puede designar un servicio distinto.": 1,
+      "Las fuentes identifican a Cook como bajista. «On x-ray» no tiene un significado musical inequívoco.": 1,
+      "El término puede designar la película o el fenómeno social; «appeared in a film» no aclara el sujeto.": 1,
+      "«Ranked egg» carece de unidad, número o categoría de clasificación interpretable.": 1,
+      "Se confirma que es inglés. El adjetivo «tall» no tiene umbral ni referencia en la afirmación.": 1,
+      "La filmografía tabular puede perder fechas y papeles al segmentarse. Verificar créditos individuales y fechas de emisión frente al intervalo adolescente antes de declarar suficiente la búsqueda. Astra excluye el caso por búsqueda inconclusa o pérdida de información al segmentar.": 1,
+      "«Part of» podría significar pertenencia estatal, presencia territorial o relación política.": 1,
+      "La infobox atribuye el montaje a Masahiro Hirakubo. El campo de montaje se pierde al segmentar y la consulta por su editor no ofrece prosa corroborante. Astra excluye el caso por búsqueda inconclusa o pérdida de información al segmentar.": 1,
+      "Se repitió la consulta al álbum; falta buscar crítica, reseña humorística o una publicación que pueda aclarar «dog critics». La recepción convencional del álbum no excluye esas lecturas. Astra excluye el caso por búsqueda inconclusa o pérdida de información al segmentar.": 1,
+      "Los tres períodos de gobierno están documentados, pero falta la numeración inequívoca del mandato aludido.": 1,
+      "La representación cinematográfica no resuelve el sentido de suplantación que también admite el verbo.": 1,
+      "Las fuentes distinguen dirección, historia y guion. Falta acreditar el papel de Spielberg en el sentido preciso de coautoría.": 1
+    }
+  },
+  "calibracion_sha256": "2eeee285a71d9d67beff44bc81c49064324f9ffeb182f6fbb805d414ca30a490",
+  "manifiesto_sha256": "c7291bf44edc52220a0a1cedcd45af9768fc491ffa85d77497f2329d83d7200d",
+  "tiempos_sha256": "6f4a5f5578444b667bc48fb802d90a48883fa29f0971023b2fc8becff44d123d",
+  "claims_sha256": "d1743d0fe47d61bc96d2db5718cb702159201bdf0e9703493e53d3d6c69244fb"
+}

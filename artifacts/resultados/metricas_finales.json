@@ -1,0 +1,2610 @@
+{
+  "clasico": "R3_lexico_M2",
+  "moderno": "R3_bge_M4_orden",
+  "cobertura": {
+    "total": 200,
+    "resueltos": 167,
+    "motivos_exclusion": {
+      "La valoración de una red de senderos como «strong» carece de criterio verificable.": 1,
+      "Están documentados su papel y críticas a la película, pero «gained acclaim» no identifica reconocimiento, fecha ni objeto.": 1,
+      "Interrumpió giras en el pasado. El claim expresa una actitud presente, sin una fecha o declaración concreta.": 1,
+      "Twilight puede designar varias obras. Se revisaron los Bee Gees y la película de 2008 sin fijar el referente.": 1,
+      "Las fuentes describen al KGB como institución soviética sometida a leyes militares. «Russian army» podría aludir a instituciones distintas.": 1,
+      "Ganó la categoría en los Goya. El claim no identifica el certamen y podría referirse a otro premio.": 1,
+      "El nombre puede referirse al personaje, largometraje o serie. No se especifica una obra.": 1,
+      "El idealismo es una doctrina y la expresión «led» puede referirse a dirección política o influencia intelectual.": 1,
+      "Dos películas homónimas tienen países distintos. Sin año o director la identidad queda abierta.": 1,
+      "Las fuentes describen una frontera compartida. «Shares a coffee» no identifica una relación geográfica interpretable.": 1,
+      "Se consultaron productora y lista de producciones. Un listado de series emitidas ofrece cobertura limitada para proyectos cancelados antes de estrenarse. Conviene rastrear anuncios de desarrollo y cancelación por alias de la productora. Astra excluye el caso por búsqueda inconclusa o pérdida de información al segmentar.": 1,
+      "Las revisiones verificadas conservan 150 437 km² y 113 729 km² en plantillas de conversión. Esto supone un 32,28 % más sobre el área de North Island. El segmentador dejó vacíos en las dos oraciones respectivas. Astra excluye el caso por búsqueda inconclusa o pérdida de información al segmentar.": 1,
+      "In Cold Blood le tomó seis años; «the book» no identifica cuál de sus libros se quiere verificar.": 1,
+      "Existen localidades llamadas Liverpool en Inglaterra y Estados Unidos. El claim no las distingue.": 1,
+      "«Philomena» puede aludir a la película o a Philomena Lee. La fuente no resuelve el referente.": 1,
+      "Hay al menos dos personas con ese nombre; no se puede asignar una religión anterior sin identificar a la persona.": 1,
+      "Se describen rescate, vigilancia y una división aeronáutica; «aeronautical agriculture» no identifica claramente una competencia oficial.": 1,
+      "La infobox del quinto episodio de la primera temporada indica 57 minutos. La duración exacta no tiene clave admisible en la prosa. También queda por definir si «hour-long» se usa en sentido aproximado. Astra excluye el caso por búsqueda inconclusa o pérdida de información al segmentar.": 1,
+      "La valoración «famous» requiere definir un indicador y confirmar la identidad exacta.": 1,
+      "Se recuperaron varias películas homónimas. Falta año, director u otro identificador para comprobar el formato.": 1,
+      "Se documenta el origen histórico relacionado con Cólquida. «Significant» carece de un criterio verificable para el pueblo georgiano.": 1,
+      "El total documentado es doce. «Got to seven» puede referirse al umbral alcanzado o a un total exacto.": 1,
+      "El nombre remite a varias obras y el juicio «unremarkable» carece de un criterio establecido.": 1,
+      "La explicación del nombre de Antigua no resuelve el origen del nombre completo del Estado.": 1,
+      "Una filmografía segmentada que pierde tablas no sustenta un conteo exacto de cincuenta.": 1,
+      "La gobernación de Arkansas está acreditada. La lista de Kansas no conserva la nómina completa en prosa.": 1,
+      "Las explicaciones consultadas tratan el nombre de Antigua y no atribuyen a Isabel I el nombre completo del país.": 1,
+      "El traslado al barrio se fecha en 1770. La identificación con los límites históricos del distrito y el sentido de «since» quedan abiertos.": 1,
+      "La consulta al artículo confirma que es cineasta inglés. Para evaluar ciudadanía estadounidense adicional, hace falta probar naturalización, doble ciudadanía o antecedentes familiares, con más de una búsqueda repetida del mismo título. Astra excluye el caso por búsqueda inconclusa o pérdida de información al segmentar.": 1,
+      "El título remite a un EP y el verbo «attended» presupone un evento sin identificar.": 1,
+      "Actuar como amicus curiae difiere de ser parte en litigio; las búsquedas no establecen un conteo superior a cinco.": 1,
+      "El distribuidor está identificado como empresa estadounidense de distribución. No se establece que la misma entidad sea un estudio de producción.": 1,
+      "Se documentan seis semanas en Billboard. La coincidencia numérica no descarta otra lista de nombre ambiguo.": 1
+    }
+  },
+  "reserva_sha256": "56f4515f68d4a739d4c281ecb520ee8257f722be6dfdfb35635dd060cb7cfe2e",
+  "freeze_sha256": "edb6d3001d6c7c8b3faf815db7058c71353c37ec8458d194a9d0127a78cc9388",
+  "corridas": {
+    "M0_mayoria": {
+      "fever": 0.0,
+      "correctos": 0,
+      "reporte": {
+        "SUPPORTS": {
+          "precision": 0.40119760479041916,
+          "recall": 1.0,
+          "f1-score": 0.5726495726495726,
+          "support": 67.0
+        },
+        "REFUTES": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 73.0
+        },
+        "NOT ENOUGH INFO": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 27.0
+        },
+        "accuracy": 0.40119760479041916,
+        "macro avg": {
+          "precision": 0.13373253493013973,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.19088319088319086,
+          "support": 167.0
+        },
+        "weighted avg": {
+          "precision": 0.16095951808956938,
+          "recall": 0.40119760479041916,
+          "f1-score": 0.22974563693126565,
+          "support": 167.0
+        }
+      },
+      "matriz_confusion": [
+        [
+          67,
+          0,
+          0,
+          0
+        ],
+        [
+          73,
+          0,
+          0,
+          0
+        ],
+        [
+          27,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "orden_matriz": [
+        "SUPPORTS",
+        "REFUTES",
+        "NOT ENOUGH INFO",
+        "AUSENTE"
+      ]
+    },
+    "M0_uniforme": {
+      "fever": 0.0658682634730539,
+      "correctos": 11,
+      "reporte": {
+        "SUPPORTS": {
+          "precision": 0.48484848484848486,
+          "recall": 0.47761194029850745,
+          "f1-score": 0.48120300751879697,
+          "support": 67.0
+        },
+        "REFUTES": {
+          "precision": 0.4791666666666667,
+          "recall": 0.3150684931506849,
+          "f1-score": 0.38016528925619836,
+          "support": 73.0
+        },
+        "NOT ENOUGH INFO": {
+          "precision": 0.20754716981132076,
+          "recall": 0.4074074074074074,
+          "f1-score": 0.275,
+          "support": 27.0
+        },
+        "accuracy": 0.39520958083832336,
+        "macro avg": {
+          "precision": 0.39052077377549077,
+          "recall": 0.40002928028553325,
+          "f1-score": 0.3787894322583318,
+          "support": 167.0
+        },
+        "weighted avg": {
+          "precision": 0.4375316690803642,
+          "recall": 0.39520958083832336,
+          "f1-score": 0.4036986084997717,
+          "support": 167.0
+        }
+      },
+      "matriz_confusion": [
+        [
+          32,
+          19,
+          16,
+          0
+        ],
+        [
+          24,
+          23,
+          26,
+          0
+        ],
+        [
+          10,
+          6,
+          11,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "orden_matriz": [
+        "SUPPORTS",
+        "REFUTES",
+        "NOT ENOUGH INFO",
+        "AUSENTE"
+      ]
+    },
+    "M1_logistica": {
+      "fever": 0.041916167664670656,
+      "correctos": 7,
+      "reporte": {
+        "SUPPORTS": {
+          "precision": 0.5178571428571429,
+          "recall": 0.8656716417910447,
+          "f1-score": 0.6480446927374302,
+          "support": 67.0
+        },
+        "REFUTES": {
+          "precision": 0.8157894736842105,
+          "recall": 0.4246575342465753,
+          "f1-score": 0.5585585585585585,
+          "support": 73.0
+        },
+        "NOT ENOUGH INFO": {
+          "precision": 0.4117647058823529,
+          "recall": 0.25925925925925924,
+          "f1-score": 0.3181818181818182,
+          "support": 27.0
+        },
+        "accuracy": 0.5748502994011976,
+        "macro avg": {
+          "precision": 0.5818037741412354,
+          "recall": 0.5165294784322931,
+          "f1-score": 0.5082616898259357,
+          "support": 167.0
+        },
+        "weighted avg": {
+          "precision": 0.6309383665221526,
+          "recall": 0.5748502994011976,
+          "f1-score": 0.5555968759227047,
+          "support": 167.0
+        }
+      },
+      "matriz_confusion": [
+        [
+          58,
+          3,
+          6,
+          0
+        ],
+        [
+          38,
+          31,
+          4,
+          0
+        ],
+        [
+          16,
+          4,
+          7,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "orden_matriz": [
+        "SUPPORTS",
+        "REFUTES",
+        "NOT ENOUGH INFO",
+        "AUSENTE"
+      ]
+    },
+    "M1_naive_bayes": {
+      "fever": 0.011976047904191617,
+      "correctos": 2,
+      "reporte": {
+        "SUPPORTS": {
+          "precision": 0.46715328467153283,
+          "recall": 0.9552238805970149,
+          "f1-score": 0.6274509803921569,
+          "support": 67.0
+        },
+        "REFUTES": {
+          "precision": 0.9047619047619048,
+          "recall": 0.2602739726027397,
+          "f1-score": 0.40425531914893614,
+          "support": 73.0
+        },
+        "NOT ENOUGH INFO": {
+          "precision": 0.2222222222222222,
+          "recall": 0.07407407407407407,
+          "f1-score": 0.1111111111111111,
+          "support": 27.0
+        },
+        "accuracy": 0.5089820359281437,
+        "macro avg": {
+          "precision": 0.5313791372185532,
+          "recall": 0.4298573090912763,
+          "f1-score": 0.38093913688406805,
+          "support": 167.0
+        },
+        "weighted avg": {
+          "precision": 0.6188436474288128,
+          "recall": 0.5089820359281437,
+          "f1-score": 0.44640631128231645,
+          "support": 167.0
+        }
+      },
+      "matriz_confusion": [
+        [
+          64,
+          1,
+          2,
+          0
+        ],
+        [
+          49,
+          19,
+          5,
+          0
+        ],
+        [
+          24,
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "orden_matriz": [
+        "SUPPORTS",
+        "REFUTES",
+        "NOT ENOUGH INFO",
+        "AUSENTE"
+      ]
+    },
+    "R1_lexico_M2": {
+      "fever": 0.04790419161676647,
+      "correctos": 8,
+      "reporte": {
+        "SUPPORTS": {
+          "precision": 0.49019607843137253,
+          "recall": 0.746268656716418,
+          "f1-score": 0.591715976331361,
+          "support": 67.0
+        },
+        "REFUTES": {
+          "precision": 0.7931034482758621,
+          "recall": 0.3150684931506849,
+          "f1-score": 0.45098039215686275,
+          "support": 73.0
+        },
+        "NOT ENOUGH INFO": {
+          "precision": 0.16666666666666666,
+          "recall": 0.2222222222222222,
+          "f1-score": 0.19047619047619047,
+          "support": 27.0
+        },
+        "accuracy": 0.47305389221556887,
+        "macro avg": {
+          "precision": 0.48332206445796716,
+          "recall": 0.427853124029775,
+          "f1-score": 0.41105751965480475,
+          "support": 167.0
+        },
+        "weighted avg": {
+          "precision": 0.5702975387966461,
+          "recall": 0.47305389221556887,
+          "f1-score": 0.4653257256557443,
+          "support": 167.0
+        }
+      },
+      "matriz_confusion": [
+        [
+          50,
+          1,
+          16,
+          0
+        ],
+        [
+          36,
+          23,
+          14,
+          0
+        ],
+        [
+          16,
+          5,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "orden_matriz": [
+        "SUPPORTS",
+        "REFUTES",
+        "NOT ENOUGH INFO",
+        "AUSENTE"
+      ]
+    },
+    "R1_lexico_M2_equiparado": {
+      "fever": 0.09580838323353294,
+      "correctos": 16,
+      "reporte": {
+        "SUPPORTS": {
+          "precision": 0.5081967213114754,
+          "recall": 0.4626865671641791,
+          "f1-score": 0.484375,
+          "support": 67.0
+        },
+        "REFUTES": {
+          "precision": 0.7073170731707317,
+          "recall": 0.3972602739726027,
+          "f1-score": 0.5087719298245614,
+          "support": 73.0
+        },
+        "NOT ENOUGH INFO": {
+          "precision": 0.2153846153846154,
+          "recall": 0.5185185185185185,
+          "f1-score": 0.30434782608695654,
+          "support": 27.0
+        },
+        "accuracy": 0.4431137724550898,
+        "macro avg": {
+          "precision": 0.4769661366222742,
+          "recall": 0.4594884532184335,
+          "f1-score": 0.432498251970506,
+          "support": 167.0
+        },
+        "weighted avg": {
+          "precision": 0.5478964747587838,
+          "recall": 0.4431137724550898,
+          "f1-score": 0.46593333641641205,
+          "support": 167.0
+        }
+      },
+      "matriz_confusion": [
+        [
+          31,
+          8,
+          28,
+          0
+        ],
+        [
+          21,
+          29,
+          23,
+          0
+        ],
+        [
+          9,
+          4,
+          14,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "orden_matriz": [
+        "SUPPORTS",
+        "REFUTES",
+        "NOT ENOUGH INFO",
+        "AUSENTE"
+      ]
+    },
+    "R1_lexico_M3": {
+      "fever": 0.08383233532934131,
+      "correctos": 14,
+      "reporte": {
+        "SUPPORTS": {
+          "precision": 0.39473684210526316,
+          "recall": 0.22388059701492538,
+          "f1-score": 0.2857142857142857,
+          "support": 67.0
+        },
+        "REFUTES": {
+          "precision": 0.4852941176470588,
+          "recall": 0.4520547945205479,
+          "f1-score": 0.46808510638297873,
+          "support": 73.0
+        },
+        "NOT ENOUGH INFO": {
+          "precision": 0.19672131147540983,
+          "recall": 0.4444444444444444,
+          "f1-score": 0.2727272727272727,
+          "support": 27.0
+        },
+        "accuracy": 0.3592814371257485,
+        "macro avg": {
+          "precision": 0.35891742374257724,
+          "recall": 0.37345994532663923,
+          "f1-score": 0.3421755549415124,
+          "support": 167.0
+        },
+        "weighted avg": {
+          "precision": 0.4023072719708024,
+          "recall": 0.3592814371257485,
+          "f1-score": 0.3633335704937182,
+          "support": 167.0
+        }
+      },
+      "matriz_confusion": [
+        [
+          15,
+          25,
+          27,
+          0
+        ],
+        [
+          18,
+          33,
+          22,
+          0
+        ],
+        [
+          5,
+          10,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "orden_matriz": [
+        "SUPPORTS",
+        "REFUTES",
+        "NOT ENOUGH INFO",
+        "AUSENTE"
+      ]
+    },
+    "R1_lexico_M4_orden": {
+      "fever": 0.1317365269461078,
+      "correctos": 22,
+      "reporte": {
+        "SUPPORTS": {
+          "precision": 0.8461538461538461,
+          "recall": 0.3283582089552239,
+          "f1-score": 0.4731182795698925,
+          "support": 67.0
+        },
+        "REFUTES": {
+          "precision": 0.7209302325581395,
+          "recall": 0.4246575342465753,
+          "f1-score": 0.5344827586206896,
+          "support": 73.0
+        },
+        "NOT ENOUGH INFO": {
+          "precision": 0.20408163265306123,
+          "recall": 0.7407407407407407,
+          "f1-score": 0.32,
+          "support": 27.0
+        },
+        "accuracy": 0.437125748502994,
+        "macro avg": {
+          "precision": 0.5903885704550157,
+          "recall": 0.49791882798084663,
+          "f1-score": 0.44253367939686067,
+          "support": 167.0
+        },
+        "weighted avg": {
+          "precision": 0.6876072979082906,
+          "recall": 0.437125748502994,
+          "f1-score": 0.47518662341612655,
+          "support": 167.0
+        }
+      },
+      "matriz_confusion": [
+        [
+          22,
+          7,
+          38,
+          0
+        ],
+        [
+          2,
+          31,
+          40,
+          0
+        ],
+        [
+          2,
+          5,
+          20,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "orden_matriz": [
+        "SUPPORTS",
+        "REFUTES",
+        "NOT ENOUGH INFO",
+        "AUSENTE"
+      ]
+    },
+    "R2_bge_M2": {
+      "fever": 0.10179640718562874,
+      "correctos": 17,
+      "reporte": {
+        "SUPPORTS": {
+          "precision": 0.5348837209302325,
+          "recall": 0.6865671641791045,
+          "f1-score": 0.6013071895424836,
+          "support": 67.0
+        },
+        "REFUTES": {
+          "precision": 0.8333333333333334,
+          "recall": 0.3424657534246575,
+          "f1-score": 0.4854368932038835,
+          "support": 73.0
+        },
+        "NOT ENOUGH INFO": {
+          "precision": 0.2549019607843137,
+          "recall": 0.48148148148148145,
+          "f1-score": 0.3333333333333333,
+          "support": 27.0
+        },
+        "accuracy": 0.5029940119760479,
+        "macro avg": {
+          "precision": 0.5410396716826266,
+          "recall": 0.5035047996950811,
+          "f1-score": 0.4733591386932334,
+          "support": 167.0
+        },
+        "weighted avg": {
+          "precision": 0.6200772190229663,
+          "recall": 0.5029940119760479,
+          "f1-score": 0.5073321850492808,
+          "support": 167.0
+        }
+      },
+      "matriz_confusion": [
+        [
+          46,
+          1,
+          20,
+          0
+        ],
+        [
+          30,
+          25,
+          18,
+          0
+        ],
+        [
+          10,
+          4,
+          13,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "orden_matriz": [
+        "SUPPORTS",
+        "REFUTES",
+        "NOT ENOUGH INFO",
+        "AUSENTE"
+      ]
+    },
+    "R2_bge_M2_equiparado": {
+      "fever": 0.11976047904191617,
+      "correctos": 20,
+      "reporte": {
+        "SUPPORTS": {
+          "precision": 0.5625,
+          "recall": 0.40298507462686567,
+          "f1-score": 0.46956521739130436,
+          "support": 67.0
+        },
+        "REFUTES": {
+          "precision": 0.7631578947368421,
+          "recall": 0.3972602739726027,
+          "f1-score": 0.5225225225225225,
+          "support": 73.0
+        },
+        "NOT ENOUGH INFO": {
+          "precision": 0.20987654320987653,
+          "recall": 0.6296296296296297,
+          "f1-score": 0.3148148148148148,
+          "support": 27.0
+        },
+        "accuracy": 0.437125748502994,
+        "macro avg": {
+          "precision": 0.5118448126489062,
+          "recall": 0.47662499274303266,
+          "f1-score": 0.43563418490954725,
+          "support": 167.0
+        },
+        "weighted avg": {
+          "precision": 0.593201754385965,
+          "recall": 0.437125748502994,
+          "f1-score": 0.4676946928704284,
+          "support": 167.0
+        }
+      },
+      "matriz_confusion": [
+        [
+          27,
+          5,
+          35,
+          0
+        ],
+        [
+          15,
+          29,
+          29,
+          0
+        ],
+        [
+          6,
+          4,
+          17,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "orden_matriz": [
+        "SUPPORTS",
+        "REFUTES",
+        "NOT ENOUGH INFO",
+        "AUSENTE"
+      ]
+    },
+    "R2_bge_M3": {
+      "fever": 0.09580838323353294,
+      "correctos": 16,
+      "reporte": {
+        "SUPPORTS": {
+          "precision": 0.425,
+          "recall": 0.2537313432835821,
+          "f1-score": 0.3177570093457944,
+          "support": 67.0
+        },
+        "REFUTES": {
+          "precision": 0.4857142857142857,
+          "recall": 0.4657534246575342,
+          "f1-score": 0.4755244755244755,
+          "support": 73.0
+        },
+        "NOT ENOUGH INFO": {
+          "precision": 0.21052631578947367,
+          "recall": 0.4444444444444444,
+          "f1-score": 0.2857142857142857,
+          "support": 27.0
+        },
+        "accuracy": 0.3772455089820359,
+        "macro avg": {
+          "precision": 0.3737468671679198,
+          "recall": 0.38797640412852025,
+          "f1-score": 0.35966525686151857,
+          "support": 167.0
+        },
+        "weighted avg": {
+          "precision": 0.4168643915177164,
+          "recall": 0.3772455089820359,
+          "f1-score": 0.381540670980483,
+          "support": 167.0
+        }
+      },
+      "matriz_confusion": [
+        [
+          17,
+          26,
+          24,
+          0
+        ],
+        [
+          18,
+          34,
+          21,
+          0
+        ],
+        [
+          5,
+          10,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "orden_matriz": [
+        "SUPPORTS",
+        "REFUTES",
+        "NOT ENOUGH INFO",
+        "AUSENTE"
+      ]
+    },
+    "R2_bge_M4_orden": {
+      "fever": 0.12574850299401197,
+      "correctos": 21,
+      "reporte": {
+        "SUPPORTS": {
+          "precision": 0.7083333333333334,
+          "recall": 0.5074626865671642,
+          "f1-score": 0.591304347826087,
+          "support": 67.0
+        },
+        "REFUTES": {
+          "precision": 0.7346938775510204,
+          "recall": 0.4931506849315068,
+          "f1-score": 0.5901639344262295,
+          "support": 73.0
+        },
+        "NOT ENOUGH INFO": {
+          "precision": 0.24285714285714285,
+          "recall": 0.6296296296296297,
+          "f1-score": 0.35051546391752575,
+          "support": 27.0
+        },
+        "accuracy": 0.5209580838323353,
+        "macro avg": {
+          "precision": 0.5619614512471656,
+          "recall": 0.5434143337094336,
+          "f1-score": 0.5106612487232808,
+          "support": 167.0
+        },
+        "weighted avg": {
+          "precision": 0.6445995763574891,
+          "recall": 0.5209580838323353,
+          "f1-score": 0.5518759044505136,
+          "support": 167.0
+        }
+      },
+      "matriz_confusion": [
+        [
+          34,
+          7,
+          26,
+          0
+        ],
+        [
+          10,
+          36,
+          27,
+          0
+        ],
+        [
+          4,
+          6,
+          17,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "orden_matriz": [
+        "SUPPORTS",
+        "REFUTES",
+        "NOT ENOUGH INFO",
+        "AUSENTE"
+      ]
+    },
+    "R2_lexico_M2": {
+      "fever": 0.041916167664670656,
+      "correctos": 7,
+      "reporte": {
+        "SUPPORTS": {
+          "precision": 0.45045045045045046,
+          "recall": 0.746268656716418,
+          "f1-score": 0.5617977528089888,
+          "support": 67.0
+        },
+        "REFUTES": {
+          "precision": 0.8571428571428571,
+          "recall": 0.3287671232876712,
+          "f1-score": 0.4752475247524752,
+          "support": 73.0
+        },
+        "NOT ENOUGH INFO": {
+          "precision": 0.14285714285714285,
+          "recall": 0.14814814814814814,
+          "f1-score": 0.14545454545454545,
+          "support": 27.0
+        },
+        "accuracy": 0.46706586826347307,
+        "macro avg": {
+          "precision": 0.4834834834834834,
+          "recall": 0.40772797605074573,
+          "f1-score": 0.3941666076720032,
+          "support": 167.0
+        },
+        "weighted avg": {
+          "precision": 0.5784955186152791,
+          "recall": 0.46706586826347307,
+          "f1-score": 0.4566514459425489,
+          "support": 167.0
+        }
+      },
+      "matriz_confusion": [
+        [
+          50,
+          1,
+          16,
+          0
+        ],
+        [
+          41,
+          24,
+          8,
+          0
+        ],
+        [
+          20,
+          3,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "orden_matriz": [
+        "SUPPORTS",
+        "REFUTES",
+        "NOT ENOUGH INFO",
+        "AUSENTE"
+      ]
+    },
+    "R2_lexico_M2_equiparado": {
+      "fever": 0.08383233532934131,
+      "correctos": 14,
+      "reporte": {
+        "SUPPORTS": {
+          "precision": 0.4788732394366197,
+          "recall": 0.5074626865671642,
+          "f1-score": 0.4927536231884058,
+          "support": 67.0
+        },
+        "REFUTES": {
+          "precision": 0.75,
+          "recall": 0.410958904109589,
+          "f1-score": 0.5309734513274337,
+          "support": 73.0
+        },
+        "NOT ENOUGH INFO": {
+          "precision": 0.19642857142857142,
+          "recall": 0.4074074074074074,
+          "f1-score": 0.26506024096385544,
+          "support": 27.0
+        },
+        "accuracy": 0.4491017964071856,
+        "macro avg": {
+          "precision": 0.4751006036217304,
+          "recall": 0.44194299936138687,
+          "f1-score": 0.429595771826565,
+          "support": 167.0
+        },
+        "weighted avg": {
+          "precision": 0.5517250207833829,
+          "recall": 0.4491017964071856,
+          "f1-score": 0.4726477916559877,
+          "support": 167.0
+        }
+      },
+      "matriz_confusion": [
+        [
+          34,
+          5,
+          28,
+          0
+        ],
+        [
+          26,
+          30,
+          17,
+          0
+        ],
+        [
+          11,
+          5,
+          11,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "orden_matriz": [
+        "SUPPORTS",
+        "REFUTES",
+        "NOT ENOUGH INFO",
+        "AUSENTE"
+      ]
+    },
+    "R2_lexico_M3": {
+      "fever": 0.0718562874251497,
+      "correctos": 12,
+      "reporte": {
+        "SUPPORTS": {
+          "precision": 0.4222222222222222,
+          "recall": 0.2835820895522388,
+          "f1-score": 0.3392857142857143,
+          "support": 67.0
+        },
+        "REFUTES": {
+          "precision": 0.453125,
+          "recall": 0.3972602739726027,
+          "f1-score": 0.4233576642335766,
+          "support": 73.0
+        },
+        "NOT ENOUGH INFO": {
+          "precision": 0.1724137931034483,
+          "recall": 0.37037037037037035,
+          "f1-score": 0.23529411764705882,
+          "support": 27.0
+        },
+        "accuracy": 0.3473053892215569,
+        "macro avg": {
+          "precision": 0.3492536717752235,
+          "recall": 0.35040424463173725,
+          "f1-score": 0.33264583205544995,
+          "support": 167.0
+        },
+        "weighted avg": {
+          "precision": 0.3953424329501916,
+          "recall": 0.3473053892215569,
+          "f1-score": 0.35922271570457803,
+          "support": 167.0
+        }
+      },
+      "matriz_confusion": [
+        [
+          19,
+          24,
+          24,
+          0
+        ],
+        [
+          20,
+          29,
+          24,
+          0
+        ],
+        [
+          6,
+          11,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "orden_matriz": [
+        "SUPPORTS",
+        "REFUTES",
+        "NOT ENOUGH INFO",
+        "AUSENTE"
+      ]
+    },
+    "R2_lexico_M4_orden": {
+      "fever": 0.12574850299401197,
+      "correctos": 21,
+      "reporte": {
+        "SUPPORTS": {
+          "precision": 0.6585365853658537,
+          "recall": 0.40298507462686567,
+          "f1-score": 0.5,
+          "support": 67.0
+        },
+        "REFUTES": {
+          "precision": 0.825,
+          "recall": 0.4520547945205479,
+          "f1-score": 0.584070796460177,
+          "support": 73.0
+        },
+        "NOT ENOUGH INFO": {
+          "precision": 0.23255813953488372,
+          "recall": 0.7407407407407407,
+          "f1-score": 0.35398230088495575,
+          "support": 27.0
+        },
+        "accuracy": 0.47904191616766467,
+        "macro avg": {
+          "precision": 0.5720315749669124,
+          "recall": 0.5319268699627181,
+          "f1-score": 0.4793510324483776,
+          "support": 167.0
+        },
+        "weighted avg": {
+          "precision": 0.6624312633949344,
+          "recall": 0.47904191616766467,
+          "f1-score": 0.513141857877166,
+          "support": 167.0
+        }
+      },
+      "matriz_confusion": [
+        [
+          27,
+          5,
+          35,
+          0
+        ],
+        [
+          9,
+          33,
+          31,
+          0
+        ],
+        [
+          5,
+          2,
+          20,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "orden_matriz": [
+        "SUPPORTS",
+        "REFUTES",
+        "NOT ENOUGH INFO",
+        "AUSENTE"
+      ]
+    },
+    "R3_bge_M2": {
+      "fever": 0.09580838323353294,
+      "correctos": 16,
+      "reporte": {
+        "SUPPORTS": {
+          "precision": 0.5232558139534884,
+          "recall": 0.6716417910447762,
+          "f1-score": 0.5882352941176471,
+          "support": 67.0
+        },
+        "REFUTES": {
+          "precision": 0.8571428571428571,
+          "recall": 0.3287671232876712,
+          "f1-score": 0.4752475247524752,
+          "support": 73.0
+        },
+        "NOT ENOUGH INFO": {
+          "precision": 0.22641509433962265,
+          "recall": 0.4444444444444444,
+          "f1-score": 0.3,
+          "support": 27.0
+        },
+        "accuracy": 0.48502994011976047,
+        "macro avg": {
+          "precision": 0.5356045884786561,
+          "recall": 0.4816177862589639,
+          "f1-score": 0.45449427295670747,
+          "support": 167.0
+        },
+        "weighted avg": {
+          "precision": 0.6212142254699526,
+          "recall": 0.48502994011976047,
+          "f1-score": 0.4922445150467847,
+          "support": 167.0
+        }
+      },
+      "matriz_confusion": [
+        [
+          45,
+          0,
+          22,
+          0
+        ],
+        [
+          30,
+          24,
+          19,
+          0
+        ],
+        [
+          11,
+          4,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "orden_matriz": [
+        "SUPPORTS",
+        "REFUTES",
+        "NOT ENOUGH INFO",
+        "AUSENTE"
+      ]
+    },
+    "R3_bge_M2_equiparado": {
+      "fever": 0.11377245508982035,
+      "correctos": 19,
+      "reporte": {
+        "SUPPORTS": {
+          "precision": 0.5652173913043478,
+          "recall": 0.3880597014925373,
+          "f1-score": 0.46017699115044247,
+          "support": 67.0
+        },
+        "REFUTES": {
+          "precision": 0.7837837837837838,
+          "recall": 0.3972602739726027,
+          "f1-score": 0.5272727272727272,
+          "support": 73.0
+        },
+        "NOT ENOUGH INFO": {
+          "precision": 0.19047619047619047,
+          "recall": 0.5925925925925926,
+          "f1-score": 0.2882882882882883,
+          "support": 27.0
+        },
+        "accuracy": 0.4251497005988024,
+        "macro avg": {
+          "precision": 0.513159121854774,
+          "recall": 0.45930418935257755,
+          "f1-score": 0.42524600223715264,
+          "support": 167.0
+        },
+        "weighted avg": {
+          "precision": 0.6001714884818243,
+          "recall": 0.4251497005988024,
+          "f1-score": 0.4617158759387576,
+          "support": 167.0
+        }
+      },
+      "matriz_confusion": [
+        [
+          26,
+          4,
+          37,
+          0
+        ],
+        [
+          13,
+          29,
+          31,
+          0
+        ],
+        [
+          7,
+          4,
+          16,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "orden_matriz": [
+        "SUPPORTS",
+        "REFUTES",
+        "NOT ENOUGH INFO",
+        "AUSENTE"
+      ]
+    },
+    "R3_bge_M3": {
+      "fever": 0.09580838323353294,
+      "correctos": 16,
+      "reporte": {
+        "SUPPORTS": {
+          "precision": 0.425,
+          "recall": 0.2537313432835821,
+          "f1-score": 0.3177570093457944,
+          "support": 67.0
+        },
+        "REFUTES": {
+          "precision": 0.47761194029850745,
+          "recall": 0.4383561643835616,
+          "f1-score": 0.45714285714285713,
+          "support": 73.0
+        },
+        "NOT ENOUGH INFO": {
+          "precision": 0.2,
+          "recall": 0.4444444444444444,
+          "f1-score": 0.27586206896551724,
+          "support": 27.0
+        },
+        "accuracy": 0.3652694610778443,
+        "macro avg": {
+          "precision": 0.36753731343283585,
+          "recall": 0.37884398403719605,
+          "f1-score": 0.35025397848472295,
+          "support": 167.0
+        },
+        "weighted avg": {
+          "precision": 0.4116207882741979,
+          "recall": 0.3652694610778443,
+          "f1-score": 0.3719127189201543,
+          "support": 167.0
+        }
+      },
+      "matriz_confusion": [
+        [
+          17,
+          25,
+          25,
+          0
+        ],
+        [
+          18,
+          32,
+          23,
+          0
+        ],
+        [
+          5,
+          10,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "orden_matriz": [
+        "SUPPORTS",
+        "REFUTES",
+        "NOT ENOUGH INFO",
+        "AUSENTE"
+      ]
+    },
+    "R3_bge_M4_orden": {
+      "fever": 0.1317365269461078,
+      "correctos": 22,
+      "reporte": {
+        "SUPPORTS": {
+          "precision": 0.7391304347826086,
+          "recall": 0.5074626865671642,
+          "f1-score": 0.6017699115044248,
+          "support": 67.0
+        },
+        "REFUTES": {
+          "precision": 0.7391304347826086,
+          "recall": 0.4657534246575342,
+          "f1-score": 0.5714285714285714,
+          "support": 73.0
+        },
+        "NOT ENOUGH INFO": {
+          "precision": 0.24,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.35294117647058826,
+          "support": 27.0
+        },
+        "accuracy": 0.5149700598802395,
+        "macro avg": {
+          "precision": 0.5727536231884057,
+          "recall": 0.546627592630455,
+          "f1-score": 0.5087132198011949,
+          "support": 167.0
+        },
+        "weighted avg": {
+          "precision": 0.6584326998177559,
+          "recall": 0.5149700598802395,
+          "f1-score": 0.5482771350286709,
+          "support": 167.0
+        }
+      },
+      "matriz_confusion": [
+        [
+          34,
+          7,
+          26,
+          0
+        ],
+        [
+          8,
+          34,
+          31,
+          0
+        ],
+        [
+          4,
+          5,
+          18,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "orden_matriz": [
+        "SUPPORTS",
+        "REFUTES",
+        "NOT ENOUGH INFO",
+        "AUSENTE"
+      ]
+    },
+    "R3_lexico_M2": {
+      "fever": 0.041916167664670656,
+      "correctos": 7,
+      "reporte": {
+        "SUPPORTS": {
+          "precision": 0.44545454545454544,
+          "recall": 0.7313432835820896,
+          "f1-score": 0.5536723163841808,
+          "support": 67.0
+        },
+        "REFUTES": {
+          "precision": 0.8888888888888888,
+          "recall": 0.3287671232876712,
+          "f1-score": 0.48,
+          "support": 73.0
+        },
+        "NOT ENOUGH INFO": {
+          "precision": 0.13333333333333333,
+          "recall": 0.14814814814814814,
+          "f1-score": 0.14035087719298245,
+          "support": 27.0
+        },
+        "accuracy": 0.46107784431137727,
+        "macro avg": {
+          "precision": 0.4892255892255892,
+          "recall": 0.40275285167263636,
+          "f1-score": 0.3913410645257211,
+          "support": 167.0
+        },
+        "weighted avg": {
+          "precision": 0.5888284037984636,
+          "recall": 0.46107784431137727,
+          "f1-score": 0.454643825640423,
+          "support": 167.0
+        }
+      },
+      "matriz_confusion": [
+        [
+          49,
+          0,
+          18,
+          0
+        ],
+        [
+          41,
+          24,
+          8,
+          0
+        ],
+        [
+          20,
+          3,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "orden_matriz": [
+        "SUPPORTS",
+        "REFUTES",
+        "NOT ENOUGH INFO",
+        "AUSENTE"
+      ]
+    },
+    "R3_lexico_M2_equiparado": {
+      "fever": 0.08383233532934131,
+      "correctos": 14,
+      "reporte": {
+        "SUPPORTS": {
+          "precision": 0.45588235294117646,
+          "recall": 0.4626865671641791,
+          "f1-score": 0.45925925925925926,
+          "support": 67.0
+        },
+        "REFUTES": {
+          "precision": 0.7045454545454546,
+          "recall": 0.4246575342465753,
+          "f1-score": 0.5299145299145299,
+          "support": 73.0
+        },
+        "NOT ENOUGH INFO": {
+          "precision": 0.2,
+          "recall": 0.4074074074074074,
+          "f1-score": 0.2682926829268293,
+          "support": 27.0
+        },
+        "accuracy": 0.437125748502994,
+        "macro avg": {
+          "precision": 0.45347593582887696,
+          "recall": 0.4315838362727206,
+          "f1-score": 0.4191554907002062,
+          "support": 167.0
+        },
+        "weighted avg": {
+          "precision": 0.5232091965801019,
+          "recall": 0.437125748502994,
+          "f1-score": 0.45926966163566135,
+          "support": 167.0
+        }
+      },
+      "matriz_confusion": [
+        [
+          31,
+          8,
+          28,
+          0
+        ],
+        [
+          26,
+          31,
+          16,
+          0
+        ],
+        [
+          11,
+          5,
+          11,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "orden_matriz": [
+        "SUPPORTS",
+        "REFUTES",
+        "NOT ENOUGH INFO",
+        "AUSENTE"
+      ]
+    },
+    "R3_lexico_M3": {
+      "fever": 0.0718562874251497,
+      "correctos": 12,
+      "reporte": {
+        "SUPPORTS": {
+          "precision": 0.4090909090909091,
+          "recall": 0.26865671641791045,
+          "f1-score": 0.32432432432432434,
+          "support": 67.0
+        },
+        "REFUTES": {
+          "precision": 0.453125,
+          "recall": 0.3972602739726027,
+          "f1-score": 0.4233576642335766,
+          "support": 73.0
+        },
+        "NOT ENOUGH INFO": {
+          "precision": 0.1694915254237288,
+          "recall": 0.37037037037037035,
+          "f1-score": 0.23255813953488372,
+          "support": 27.0
+        },
+        "accuracy": 0.3413173652694611,
+        "macro avg": {
+          "precision": 0.343902478171546,
+          "recall": 0.3454291202536279,
+          "f1-score": 0.32674670936426153,
+          "support": 167.0
+        },
+        "weighted avg": {
+          "precision": 0.38960171913491964,
+          "recall": 0.3413173652694611,
+          "f1-score": 0.35277789812109395,
+          "support": 167.0
+        }
+      },
+      "matriz_confusion": [
+        [
+          18,
+          24,
+          25,
+          0
+        ],
+        [
+          20,
+          29,
+          24,
+          0
+        ],
+        [
+          6,
+          11,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "orden_matriz": [
+        "SUPPORTS",
+        "REFUTES",
+        "NOT ENOUGH INFO",
+        "AUSENTE"
+      ]
+    },
+    "R3_lexico_M4_orden": {
+      "fever": 0.11976047904191617,
+      "correctos": 20,
+      "reporte": {
+        "SUPPORTS": {
+          "precision": 0.6341463414634146,
+          "recall": 0.3880597014925373,
+          "f1-score": 0.48148148148148145,
+          "support": 67.0
+        },
+        "REFUTES": {
+          "precision": 0.8157894736842105,
+          "recall": 0.4246575342465753,
+          "f1-score": 0.5585585585585585,
+          "support": 73.0
+        },
+        "NOT ENOUGH INFO": {
+          "precision": 0.2159090909090909,
+          "recall": 0.7037037037037037,
+          "f1-score": 0.33043478260869563,
+          "support": 27.0
+        },
+        "accuracy": 0.4550898203592814,
+        "macro avg": {
+          "precision": 0.5552816353522386,
+          "recall": 0.5054736464809387,
+          "f1-score": 0.45682494088291187,
+          "support": 167.0
+        },
+        "weighted avg": {
+          "precision": 0.6459280353984528,
+          "recall": 0.4550898203592814,
+          "f1-score": 0.4907531327213701,
+          "support": 167.0
+        }
+      },
+      "matriz_confusion": [
+        [
+          26,
+          5,
+          36,
+          0
+        ],
+        [
+          9,
+          31,
+          33,
+          0
+        ],
+        [
+          6,
+          2,
+          19,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "orden_matriz": [
+        "SUPPORTS",
+        "REFUTES",
+        "NOT ENOUGH INFO",
+        "AUSENTE"
+      ]
+    }
+  },
+  "diferencia_pp": 8.982035928143713,
+  "IC95_pp": [
+    4.790419161676647,
+    13.77245508982036
+  ],
+  "solo_moderno": 16,
+  "solo_clasico": 1,
+  "replicas": 10000,
+  "semilla": 42,
+  "pares": [
+    {
+      "claim_id": 455,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 1989,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 3119,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 5137,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 5378,
+      "clasico": 0,
+      "moderno": 1
+    },
+    {
+      "claim_id": 5974,
+      "clasico": 0,
+      "moderno": 1
+    },
+    {
+      "claim_id": 6507,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 7286,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 11237,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 11620,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 11656,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 13079,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 13875,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 16420,
+      "clasico": 0,
+      "moderno": 1
+    },
+    {
+      "claim_id": 17452,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 18496,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 21959,
+      "clasico": 0,
+      "moderno": 1
+    },
+    {
+      "claim_id": 22255,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 24521,
+      "clasico": 1,
+      "moderno": 1
+    },
+    {
+      "claim_id": 27301,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 32984,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 36501,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 37234,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 41947,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 43314,
+      "clasico": 0,
+      "moderno": 1
+    },
+    {
+      "claim_id": 43478,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 45192,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 45218,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 47209,
+      "clasico": 1,
+      "moderno": 1
+    },
+    {
+      "claim_id": 47210,
+      "clasico": 0,
+      "moderno": 1
+    },
+    {
+      "claim_id": 50038,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 50061,
+      "clasico": 0,
+      "moderno": 1
+    },
+    {
+      "claim_id": 50819,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 51323,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 52039,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 53662,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 57246,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 57895,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 63056,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 64237,
+      "clasico": 0,
+      "moderno": 1
+    },
+    {
+      "claim_id": 64519,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 64784,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 65331,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 69722,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 72332,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 74231,
+      "clasico": 0,
+      "moderno": 1
+    },
+    {
+      "claim_id": 75021,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 76348,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 76795,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 78232,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 79276,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 80984,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 82396,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 85923,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 87405,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 93624,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 95876,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 96470,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 97299,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 97477,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 99007,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 99495,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 100782,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 101139,
+      "clasico": 1,
+      "moderno": 1
+    },
+    {
+      "claim_id": 103757,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 103941,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 104922,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 110429,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 110585,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 111030,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 111474,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 112782,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 116125,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 119989,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 120119,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 120644,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 120836,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 120873,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 122615,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 126026,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 126157,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 126590,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 127957,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 128837,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 129063,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 131072,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 131129,
+      "clasico": 0,
+      "moderno": 1
+    },
+    {
+      "claim_id": 131740,
+      "clasico": 1,
+      "moderno": 0
+    },
+    {
+      "claim_id": 133184,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 133840,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 134894,
+      "clasico": 1,
+      "moderno": 1
+    },
+    {
+      "claim_id": 136841,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 137963,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 141466,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 142317,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 143028,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 148583,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 148642,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 149296,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 149906,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 150920,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 152680,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 154859,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 155180,
+      "clasico": 0,
+      "moderno": 1
+    },
+    {
+      "claim_id": 155899,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 161234,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 161710,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 161771,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 162837,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 163810,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 163983,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 164643,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 165909,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 168930,
+      "clasico": 1,
+      "moderno": 1
+    },
+    {
+      "claim_id": 169032,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 172309,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 173141,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 173724,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 174029,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 175488,
+      "clasico": 0,
+      "moderno": 1
+    },
+    {
+      "claim_id": 175662,
+      "clasico": 0,
+      "moderno": 1
+    },
+    {
+      "claim_id": 178217,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 178223,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 178892,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 181187,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 182050,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 182278,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 182913,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 184421,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 186611,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 186875,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 187209,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 188645,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 188888,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 189879,
+      "clasico": 0,
+      "moderno": 1
+    },
+    {
+      "claim_id": 191443,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 192210,
+      "clasico": 1,
+      "moderno": 1
+    },
+    {
+      "claim_id": 193400,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 194367,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 194450,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 196970,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 200394,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 201391,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 201459,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 202054,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 202317,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 202752,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 202990,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 204356,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 204457,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 204646,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 204652,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 205086,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 205114,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 205748,
+      "clasico": 0,
+      "moderno": 1
+    },
+    {
+      "claim_id": 208151,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 209110,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 209858,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 211017,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 214268,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 219130,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 219203,
+      "clasico": 0,
+      "moderno": 1
+    },
+    {
+      "claim_id": 219694,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 223214,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 223349,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 224192,
+      "clasico": 0,
+      "moderno": 0
+    },
+    {
+      "claim_id": 228573,
+      "clasico": 0,
+      "moderno": 0
+    }
+  ],
+  "comparacion_temporal": {
+    "n": 167,
+    "transiciones": [
+      {
+        "antes": "NOT ENOUGH INFO",
+        "despues": "NOT ENOUGH INFO",
+        "n": 22
+      },
+      {
+        "antes": "NOT ENOUGH INFO",
+        "despues": "REFUTES",
+        "n": 17
+      },
+      {
+        "antes": "NOT ENOUGH INFO",
+        "despues": "SUPPORTS",
+        "n": 13
+      },
+      {
+        "antes": "REFUTES",
+        "despues": "NOT ENOUGH INFO",
+        "n": 2
+      },
+      {
+        "antes": "REFUTES",
+        "despues": "REFUTES",
+        "n": 53
+      },
+      {
+        "antes": "REFUTES",
+        "despues": "SUPPORTS",
+        "n": 1
+      },
+      {
+        "antes": "SUPPORTS",
+        "despues": "NOT ENOUGH INFO",
+        "n": 3
+      },
+      {
+        "antes": "SUPPORTS",
+        "despues": "REFUTES",
+        "n": 3
+      },
+      {
+        "antes": "SUPPORTS",
+        "despues": "SUPPORTS",
+        "n": 53
+      }
+    ],
+    "puntajes": {
+      "M2": {
+        "aciertos_2017": 57,
+        "aciertos_2026": 7
+      },
+      "M4_orden": {
+        "aciertos_2017": 74,
+        "aciertos_2026": 22
+      }
+    },
+    "control_sha256": "c7bf5f56951f4514add156e0eec6829840e9f0dc56f6f11752157355661bd88c"
+  }
+}

@@ -1,0 +1,19 @@
+\subsection{Control de 2017 sobre la misma muestra}
+La Tabla~\ref{tab:control} resume los resultados sobre los 200 identificadores reservados para evaluación, esta vez con las etiquetas y claves históricas. El puntaje estricto y el macro-F1 usan denominadores y criterios de acierto distintos, y leerlos juntos permite ver cuánto cuesta exigir un pasaje correcto además del veredicto correcto.
+\begin{table}[ht]
+\caption{Evaluación con la referencia histórica. Las métricas están expresadas en porcentaje.}
+\label{tab:control}\centering
+\begin{tabular}{lrrr}\toprule
+Verificador & FEVER & Exactitud & Macro-F1 \\ \midrule
+M2 & 35,0 & 51,5 & 50,1 \\
+M4\_orden & 43,5 & 55,0 & 55,9 \\
+\bottomrule\end{tabular}\end{table}
+\begin{figure*}[tb]
+\centering\includegraphics[width=.76\linewidth]{figures/confusion2017.pdf}
+\caption{Distribución de las predicciones históricas en los 200 casos de evaluación. Las filas corresponden a la clase de referencia y las columnas a la predicha. El mismo recuperador suministró la evidencia a ambos verificadores.}
+\Description{Dos matrices de tres por tres comparan los conteos de M2 y M4 en cada cruce de clases.}
+\end{figure*}
+
+En este control las tres clases tienen casi el mismo número de ejemplos. M2 reconoció el 77,3\% de las afirmaciones apoyadas pero solo el 29,9\% de las refutadas. En estas últimas, sin embargo, su precisión fue del 87,0\%: emitió pocos veredictos de refutación, pero la mayoría fueron correctos. La exactitud global del 51,5\% esconde este patrón, que en cambio se ve claramente en la matriz de confusión y que no es lo mismo que fallar por igual en las tres clases.
+
+Los dos verificadores recibieron la misma lista histórica de evidencia para cada ID. Si esa lista no contiene un grupo anotado, ambos sacan cero en los casos verificables aunque acierten la etiqueta, mientras que en la clase de información insuficiente la lista no influye. Por eso la diferencia de 8,5 puntos porcentuales en FEVER mezcla cambios de clasificación que valen distinto para la métrica. Y como en este control las fuentes eran idénticas por construcción, la diferencia no se puede atribuir a que M4 recuperara mejor evidencia.

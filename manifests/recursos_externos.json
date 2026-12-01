@@ -1,0 +1,182 @@
+[
+  {
+    "grupo": "bge",
+    "ruta": "models/base/bge/config.json",
+    "url": "https://huggingface.co/BAAI/bge-reranker-v2-m3/resolve/953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e/config.json",
+    "sha256": "13dcd6c31d9fec9d1d8e158702072f62d7fa7d312a64b9fe057bec9a08cfe41a"
+  },
+  {
+    "grupo": "bge",
+    "ruta": "models/base/bge/model.safetensors",
+    "url": "https://huggingface.co/BAAI/bge-reranker-v2-m3/resolve/953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e/model.safetensors",
+    "sha256": "d9e3e081faff1eefb84019509b2f5558fd74c1a05a2c7db22f74174fcedb5286"
+  },
+  {
+    "grupo": "bge",
+    "ruta": "models/base/bge/special_tokens_map.json",
+    "url": "https://huggingface.co/BAAI/bge-reranker-v2-m3/resolve/953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e/special_tokens_map.json",
+    "sha256": "8c785abebea9ae3257b61681b4e6fd8365ceafde980c21970d001e834cf10835"
+  },
+  {
+    "grupo": "bge",
+    "ruta": "models/base/bge/tokenizer.json",
+    "url": "https://huggingface.co/BAAI/bge-reranker-v2-m3/resolve/953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e/tokenizer.json",
+    "sha256": "69564b696052886ed0ac63fa393e928384e0f8caada38c1f4864a9bfbf379c15"
+  },
+  {
+    "grupo": "bge",
+    "ruta": "models/base/bge/tokenizer_config.json",
+    "url": "https://huggingface.co/BAAI/bge-reranker-v2-m3/resolve/953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e/tokenizer_config.json",
+    "sha256": "7e4c1cc848840aeccdd763458c18dd525eb0f795c992e00ebe9c28554e7db2d4"
+  },
+  {
+    "grupo": "deberta",
+    "ruta": "models/base/deberta/config.json",
+    "url": "https://huggingface.co/microsoft/deberta-v3-base/resolve/8ccc9b6f36199bec6961081d44eb72fb3f7353f3/config.json",
+    "sha256": "649f6a1ec33c6bdd9a6486d5c66019d461139e54957073eafe9bbc2d34c75b0b"
+  },
+  {
+    "grupo": "deberta",
+    "ruta": "models/base/deberta/pytorch_model.bin",
+    "url": "https://huggingface.co/microsoft/deberta-v3-base/resolve/8ccc9b6f36199bec6961081d44eb72fb3f7353f3/pytorch_model.bin",
+    "sha256": "691d48a2800b926a19e3051def466fc2cca4f59a15e42ce4a0cf7f1b380b5e33"
+  },
+  {
+    "grupo": "deberta",
+    "ruta": "models/base/deberta/spm.model",
+    "url": "https://huggingface.co/microsoft/deberta-v3-base/resolve/8ccc9b6f36199bec6961081d44eb72fb3f7353f3/spm.model",
+    "sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd"
+  },
+  {
+    "grupo": "deberta",
+    "ruta": "models/base/deberta/tokenizer_config.json",
+    "url": "https://huggingface.co/microsoft/deberta-v3-base/resolve/8ccc9b6f36199bec6961081d44eb72fb3f7353f3/tokenizer_config.json",
+    "sha256": "3f3978e0c036f2c2588cac34a6047cbb0af0b0dc1814254e291028529805496d"
+  },
+  {
+    "grupo": "historico",
+    "ruta": "data/raw/fever/wiki-pages.zip",
+    "url": "https://fever.ai/download/fever/wiki-pages.zip",
+    "sha256": "4b06d95da6adf7fe02d2796176c670dacccb21348da89cba4c50676ab99665f2"
+  },
+  {
+    "grupo": "glove",
+    "ruta": "data/raw/glove/glove.6B.zip",
+    "url": "https://downloads.cs.stanford.edu/nlp/data/glove.6B.zip",
+    "sha256": "617afb2fe6cbd085c235baf7a465b96f4112bd7f7ccb2b2cbd649fed9cbcf2fb"
+  },
+  {
+    "grupo": "enwiki",
+    "ruta": "data/raw/enwiki/enwiki-2026-10-01-p10p1113635.xml.bz2",
+    "url": "https://dumps.wikimedia.org/other/mediawiki_content_current/enwiki/2026-10-01/xml/bzip2/enwiki-2026-10-01-p10p1113635.xml.bz2",
+    "sha256": "400d2b24b9304c1b620d7db98c9514e354411b68eb0305c8b96f1a7cf3ca7ca6"
+  },
+  {
+    "grupo": "enwiki",
+    "ruta": "data/raw/enwiki/enwiki-2026-10-01-p1113636p3871530.xml.bz2",
+    "url": "https://dumps.wikimedia.org/other/mediawiki_content_current/enwiki/2026-10-01/xml/bzip2/enwiki-2026-10-01-p1113636p3871530.xml.bz2",
+    "sha256": "9bdcb23ba5a93fffe0d16d762efe89fa42402779d521bfb6e0cb33a136c6bf00"
+  },
+  {
+    "grupo": "enwiki",
+    "ruta": "data/raw/enwiki/enwiki-2026-10-01-p13033641p18487706.xml.bz2",
+    "url": "https://dumps.wikimedia.org/other/mediawiki_content_current/enwiki/2026-10-01/xml/bzip2/enwiki-2026-10-01-p13033641p18487706.xml.bz2",
+    "sha256": "fd53060c98e77bd950a76422915e1c76b9976120e0b1cf6cded8a036f81e643c"
+  },
+  {
+    "grupo": "enwiki",
+    "ruta": "data/raw/enwiki/enwiki-2026-10-01-p18487707p23703517.xml.bz2",
+    "url": "https://dumps.wikimedia.org/other/mediawiki_content_current/enwiki/2026-10-01/xml/bzip2/enwiki-2026-10-01-p18487707p23703517.xml.bz2",
+    "sha256": "9c9f85ba6f7d5299e1672e4f4095a3993cc295adb59a0aaffa26e71d19639817"
+  },
+  {
+    "grupo": "enwiki",
+    "ruta": "data/raw/enwiki/enwiki-2026-10-01-p23703518p28683995.xml.bz2",
+    "url": "https://dumps.wikimedia.org/other/mediawiki_content_current/enwiki/2026-10-01/xml/bzip2/enwiki-2026-10-01-p23703518p28683995.xml.bz2",
+    "sha256": "563ad2c84e3ab7486741437c6d4ad76e6e6d53c7ca4dfc236307f8eb35714bf7"
+  },
+  {
+    "grupo": "enwiki",
+    "ruta": "data/raw/enwiki/enwiki-2026-10-01-p28683998p33770542.xml.bz2",
+    "url": "https://dumps.wikimedia.org/other/mediawiki_content_current/enwiki/2026-10-01/xml/bzip2/enwiki-2026-10-01-p28683998p33770542.xml.bz2",
+    "sha256": "957bffeb401e9ec9d99d580696490f58d204e03102901e531dfc877314d35f2e"
+  },
+  {
+    "grupo": "enwiki",
+    "ruta": "data/raw/enwiki/enwiki-2026-10-01-p33770543p38830113.xml.bz2",
+    "url": "https://dumps.wikimedia.org/other/mediawiki_content_current/enwiki/2026-10-01/xml/bzip2/enwiki-2026-10-01-p33770543p38830113.xml.bz2",
+    "sha256": "e1254c705c0f8274c749440b77c2577daaca97860980eca0892d49886b17b7a7"
+  },
+  {
+    "grupo": "enwiki",
+    "ruta": "data/raw/enwiki/enwiki-2026-10-01-p3871531p7979255.xml.bz2",
+    "url": "https://dumps.wikimedia.org/other/mediawiki_content_current/enwiki/2026-10-01/xml/bzip2/enwiki-2026-10-01-p3871531p7979255.xml.bz2",
+    "sha256": "dbb2b512651dfc25c614cd931d5fbe033bc789df9a67d8b5e12578c213afb8bc"
+  },
+  {
+    "grupo": "enwiki",
+    "ruta": "data/raw/enwiki/enwiki-2026-10-01-p38830114p43486389.xml.bz2",
+    "url": "https://dumps.wikimedia.org/other/mediawiki_content_current/enwiki/2026-10-01/xml/bzip2/enwiki-2026-10-01-p38830114p43486389.xml.bz2",
+    "sha256": "f873060fdceb8b324734780a4b95aeaf2ff2883829d12f2ab0ddf5800b51604c"
+  },
+  {
+    "grupo": "enwiki",
+    "ruta": "data/raw/enwiki/enwiki-2026-10-01-p43486390p48278244.xml.bz2",
+    "url": "https://dumps.wikimedia.org/other/mediawiki_content_current/enwiki/2026-10-01/xml/bzip2/enwiki-2026-10-01-p43486390p48278244.xml.bz2",
+    "sha256": "c15900c039cbc2dbea04f87e5eccf76dc009e0d9c2c71cc9267e039fc26b8f9c"
+  },
+  {
+    "grupo": "enwiki",
+    "ruta": "data/raw/enwiki/enwiki-2026-10-01-p48278245p53408686.xml.bz2",
+    "url": "https://dumps.wikimedia.org/other/mediawiki_content_current/enwiki/2026-10-01/xml/bzip2/enwiki-2026-10-01-p48278245p53408686.xml.bz2",
+    "sha256": "b0b89537eb83303f8da5a6ba7d64d58c17820977cfd951adf981ccd9915496be"
+  },
+  {
+    "grupo": "enwiki",
+    "ruta": "data/raw/enwiki/enwiki-2026-10-01-p53408687p58111405.xml.bz2",
+    "url": "https://dumps.wikimedia.org/other/mediawiki_content_current/enwiki/2026-10-01/xml/bzip2/enwiki-2026-10-01-p53408687p58111405.xml.bz2",
+    "sha256": "ea53768ff91783107d5571d9ccfd60726b6c72d816d05f2396612ff760ce17f0"
+  },
+  {
+    "grupo": "enwiki",
+    "ruta": "data/raw/enwiki/enwiki-2026-10-01-p58111406p62814577.xml.bz2",
+    "url": "https://dumps.wikimedia.org/other/mediawiki_content_current/enwiki/2026-10-01/xml/bzip2/enwiki-2026-10-01-p58111406p62814577.xml.bz2",
+    "sha256": "7084f8e21151aa3f18b06540be4d9816d583272e8d3830cd4a42cee513766ed7"
+  },
+  {
+    "grupo": "enwiki",
+    "ruta": "data/raw/enwiki/enwiki-2026-10-01-p62814578p67123700.xml.bz2",
+    "url": "https://dumps.wikimedia.org/other/mediawiki_content_current/enwiki/2026-10-01/xml/bzip2/enwiki-2026-10-01-p62814578p67123700.xml.bz2",
+    "sha256": "be555b812a019f698cc483a2b05be55ad0c69e5680de6ee32cbef6f72688151d"
+  },
+  {
+    "grupo": "enwiki",
+    "ruta": "data/raw/enwiki/enwiki-2026-10-01-p67123701p71270300.xml.bz2",
+    "url": "https://dumps.wikimedia.org/other/mediawiki_content_current/enwiki/2026-10-01/xml/bzip2/enwiki-2026-10-01-p67123701p71270300.xml.bz2",
+    "sha256": "5c86f1bd0d47041bf0de1b63160a133ab851098fdbde0a34a159976e9e5f47e6"
+  },
+  {
+    "grupo": "enwiki",
+    "ruta": "data/raw/enwiki/enwiki-2026-10-01-p71270301p75710815.xml.bz2",
+    "url": "https://dumps.wikimedia.org/other/mediawiki_content_current/enwiki/2026-10-01/xml/bzip2/enwiki-2026-10-01-p71270301p75710815.xml.bz2",
+    "sha256": "d1c460d535971c79ef5038c32483b73bac4dc8a54ddabb6285f5729fb3f7ec4b"
+  },
+  {
+    "grupo": "enwiki",
+    "ruta": "data/raw/enwiki/enwiki-2026-10-01-p75710816p80190416.xml.bz2",
+    "url": "https://dumps.wikimedia.org/other/mediawiki_content_current/enwiki/2026-10-01/xml/bzip2/enwiki-2026-10-01-p75710816p80190416.xml.bz2",
+    "sha256": "bb049384a10412337abef1c45d612e7ea3175a39a3fbfb775ef181a1f7e113a8"
+  },
+  {
+    "grupo": "enwiki",
+    "ruta": "data/raw/enwiki/enwiki-2026-10-01-p7979259p13033640.xml.bz2",
+    "url": "https://dumps.wikimedia.org/other/mediawiki_content_current/enwiki/2026-10-01/xml/bzip2/enwiki-2026-10-01-p7979259p13033640.xml.bz2",
+    "sha256": "95e8ff0b594eeb5a4c1fed405f2b7dea05eefe4d7e9799f1403fa67ff0afbe89"
+  },
+  {
+    "grupo": "enwiki",
+    "ruta": "data/raw/enwiki/enwiki-2026-10-01-p80190417p84378652.xml.bz2",
+    "url": "https://dumps.wikimedia.org/other/mediawiki_content_current/enwiki/2026-10-01/xml/bzip2/enwiki-2026-10-01-p80190417p84378652.xml.bz2",
+    "sha256": "f61936ab325706e3d6b4877f35df0281bfc556f2b760e91239b4815643c912a6"
+  }
+]

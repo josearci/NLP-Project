@@ -1,0 +1,19 @@
+# Consulta histórica para el piloto
+
+Los 30 IDs proceden de data/piloto_anotacion/claims.csv. El archivo consulta.jsonl relaciona cada afirmación con artículos escogidos a partir de su texto. Cada registro conserva el título consultado, posibles redirecciones, page_id, revision_id, fecha de edición, URL permanente, URL de la consulta, duración de la recuperación y fecha de acceso. Para los títulos repetidos, el proceso reutiliza la revisión ya descargada.
+
+La [API de revisiones de MediaWiki](https://www.mediawiki.org/wiki/API:Revisions) devuelve la última revisión disponible a las 00:00 UTC del 1 de octubre de 2026. La fecha de la exportación por sí sola no garantiza que el XML contenga esa misma revisión. Se debe cotejar page_id y revision_id con el XML del corpus antes de convertir un pasaje en evidencia oficial de ese volcado. Los offsets de los extractos cuentan caracteres Unicode del wikitext sin comprimir. Su clave auxiliar es la tupla (page_id, revision_id, inicio, fin). La revisión conserva el texto completo en revisiones/ y su huella SHA-256 para verificar la extracción.
+
+Las coincidencias léxicas solo facilitan la navegación. Conviene leer la oración completa y su contexto, interpretar el tiempo verbal de la afirmación y comprobar la identidad del artículo. Para títulos ambiguos como *Always* hacen falta búsquedas adicionales. Una coincidencia de título, un tiempo de respuesta o la falta de un pasaje recuperado no constituyen un juicio humano ni una etiqueta. Los datos de esta carpeta se utilizan exclusivamente para la consulta del piloto y permanecen fuera del índice usado para la evaluación.
+
+El texto de Wikipedia conserva su licencia y atribución. Cada URL permanente permite acceder a la revisión y al historial de autores. Véanse docs/fuentes.md y las condiciones de Wikimedia.
+
+## Cotejo directo en XML
+
+Desde la raíz del proyecto, ejecutar `python3 data/consulta_piloto/cotejar_xml.py --limite 1` para el fragmento con más páginas objetivo, o quitar el límite para inspeccionar todos los fragmentos relevantes. El script determina los rangos de IDs a partir del manifiesto de los 19 archivos, procesa bzip2/XML en streaming y reutiliza los prefijos locales. Guarda en xml_exacto/ únicamente el texto de las páginas seleccionadas y un registro JSON por fragmento. La red usa rangos de 16 MiB, con validación de Content-Range y reintentos. El registro especifica tanto la revisión auxiliar como la revisión real, su marca temporal y la igualdad del texto íntegro.
+
+Un fragmento completo solo se marca verificado al cerrar el flujo bzip2 y coincidir todos los bytes con el SHA-256 publicado. Las coincidencias parciales ya proceden del XML pero el hash del fragmento completo continúa pendiente. En reanudación se omiten fragmentos verificados y se repite desde el inicio el fragmento interrumpido para verificar su SHA-256. La selección dirigida se usa exclusivamente para adjudicación y comprobación de datos.
+
+Para actualizar la tabla por afirmación durante la ejecución, usar `python3 data/consulta_piloto/estado_xml.py`. El resultado queda en cotejo_completo.csv. Cuando la revisión del XML difiera de la recuperada por fecha, utilizar la revisión del XML y volver a inspeccionar los pasajes. Las distintas fuentes de evidencia permanecen identificadas en los formularios de trabajo.
+
+**Resultado del cotejo del 21 de noviembre de 2026.** Las 36 páginas seleccionadas para las 30 afirmaciones figuran en el XML. Las 37 asociaciones entre afirmación y artículo coinciden en identificador de revisión y SHA-256 del texto con las revisiones recuperadas por fecha. Se procesaron 20.378.749.650 bytes comprimidos de ocho fragmentos, y los ocho SHA-256 coincidieron con el manifiesto oficial. La tabla cotejo_completo.csv registra el resultado individual. Las etiquetas de verificación se determinan en el proceso de adjudicación.

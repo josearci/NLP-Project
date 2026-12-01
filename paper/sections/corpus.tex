@@ -1,0 +1,22 @@
+\subsection{Corpus de recuperación y alcance de la referencia}
+Para el experimento de recuperación no indexamos la exportación completa de Wikipedia en inglés del 1 de octubre de 2026, sino los prefijos de sus 19 fragmentos. Fijamos esa regla antes de buscar las páginas relacionadas con las afirmaciones, para que la selección no dependiera de la evaluación. Los prefijos ocupan 352 MiB y contienen 121.891 páginas del espacio principal, de las cuales 71.854 son redirecciones. De los 50.037 artículos restantes, 47.442 tienen al menos una oración que conserva nuestro segmentador. Contando también los artículos sin prosa elegible, la mediana fue de diez oraciones por artículo y el percentil 95 de 116. En total, el catálogo tiene 1.398.182 oraciones, incluidas 47 que quedaron en páginas marcadas como redirecciones.
+
+Esta decisión tiene un costo que se puede medir. En el piloto, las 20 afirmaciones verificables según la referencia de 2017 citaban 20 títulos distintos, y ninguno apareció con el mismo título normalizado en el índice reducido. Un sistema todavía podría encontrar evidencia equivalente en otro artículo. Pero cuando falla, hay que distinguir tres causas posibles: que la fuente no esté en el índice, que esté pero quede mal ubicada en el ranking, o que el clasificador se equivoque a pesar de recibir evidencia suficiente.
+
+Para ver cuánto cambió el texto entre versiones, buscamos cada oración histórica en la revisión más reciente del artículo correspondiente dentro del volcado. De las 28 referencias históricas únicas del piloto, pudimos comparar 26 con su revisión de 2026. Solo una coincidió después de normalizar el texto; en las otras 25 cambió la redacción, la segmentación o el texto extraído. Ahora bien, que el texto cambie no significa que cambie el veredicto. El artículo de Brazzers, por ejemplo, mantuvo Montreal como sede y agregó información sobre su domicilio legal. Para verificar una afirmación sobre la sede, las dos versiones llevan a la misma conclusión aunque lo digan de forma distinta.
+\subsection{Duplicados y particiones de entrenamiento}
+El archivo de entrenamiento tenía 145.449 filas y el de desarrollo público 19.998. Al auditar los textos encontramos 9.932 duplicados dentro de entrenamiento, 403 dentro de desarrollo y tres coincidencias entre ambos archivos. Algunos duplicados tenían además etiquetas distintas. Esto significa que separar los datos solo por identificador no basta, porque dos IDs diferentes pueden ser la misma afirmación. Por eso, antes de permutar las filas para seleccionar las reservas, filtramos las coincidencias textuales.
+
+En entrenamiento agrupamos las afirmaciones en componentes conectados por páginas de evidencia compartidas, y asignamos cada componente completo a una sola partición interna. El componente más grande reunía 76.314 afirmaciones, lo que explica por qué es tan difícil exigir al mismo tiempo proporciones exactas por clase y ninguna página compartida entre particiones. Después de la asignación no quedó ninguna página compartida entre entrenamiento y validación interna. Las reservas de desarrollo siguen otra regla, y la auditoría sí encuentra páginas que aparecen tanto en entrenamiento como en desarrollo. Aun así, haber visto una entidad durante el entrenamiento no es lo mismo que haber visto la afirmación particular sobre ella.
+
+\begin{table}[tb]
+\caption{Distribución histórica después de construir las particiones internas. La reserva principal de 300 se obtuvo por separado.}
+\centering\begin{tabular}{lrr}\toprule
+Etiqueta FEVER & Entrenamiento & Validación\\\midrule
+SUPPORTS & 66.401 & 7.376\\
+REFUTES & 25.249 & 2.913\\
+NOT ENOUGH INFO & 30.220 & 3.358\\
+\bottomrule\end{tabular}
+\end{table}
+
+Como se ve en la tabla, en el conjunto interno predominan las afirmaciones apoyadas. Por eso un modelo que siempre predice la misma clase puede superar en exactitud a uno que elige al azar, aunque ignore por completo las otras dos clases. Muestrear de forma balanceada reduce ese incentivo durante el ajuste, pero cambia la distribución con la que el modelo estima la probabilidad de cada clase. Para que los resultados se puedan comparar, en cada medición indicamos qué conjunto y qué vista de los datos usamos.

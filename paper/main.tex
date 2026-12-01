@@ -1,0 +1,76 @@
+\documentclass[manuscript,nonacm,screen]{acmart}
+\usepackage[spanish,es-nodecimaldot,es-tabla]{babel}
+\settopmatter{printfolios=true,printacmref=false}
+\title{Verificar afirmaciones de FEVER con una versión posterior de Wikipedia}
+\author{Ivan David Suarez Ruiz}
+\affiliation{\institution{Universidad de los Andes}\city{Bogotá}\country{Colombia}}
+\author{Diego Rodríguez Baquero}
+\affiliation{\institution{Universidad de los Andes}\city{Bogotá}\country{Colombia}}
+\author{Jose Arciniegas Polanco}
+\affiliation{\institution{Universidad de los Andes}\city{Bogotá}\country{Colombia}}
+\renewcommand{\shortauthors}{Suarez Ruiz, Rodríguez Baquero y Arciniegas Polanco}
+\begin{document}
+\begin{abstract}
+FEVER mide si un sistema puede verificar afirmaciones con Wikipedia, pero su evidencia de referencia está atada a la versión de 2017. Cuando Wikipedia reescribe una oración, esa referencia puede desaparecer aunque el veredicto siga siendo el mismo. En este trabajo comparamos un pipeline clásico (BM25 con títulos, selección léxica de oraciones y regresión logística) con uno moderno (el mismo recuperador, BGE-reranker-v2-m3 y DeBERTa-v3) sobre la exportación de Wikipedia en inglés del 1 de octubre de 2026. En 167 afirmaciones adjudicadas de la reserva de evaluación, el clásico obtuvo un FEVER de 4,19\% y el moderno de 13,17\%, con una diferencia emparejada de 8,98 puntos porcentuales (IC del 95\% de 4,79 a 13,77). La mejora, sin embargo, casi no viene de encontrar mejor la evidencia: 14 de los 15 aciertos netos adicionales son de la clase de información insuficiente, y solo 6 de las 140 afirmaciones verificables tenían su evidencia completa dentro del índice. El problema principal está en la recuperación. En un control histórico, el macro-F1 de DeBERTa cae de 0,812 con evidencia de referencia a 0,490 con evidencia recuperada. Además, solo una de las 26 oraciones históricas comparables del piloto conservó el mismo texto en 2026, lo que muestra que reutilizar las claves de 2017 no sirve para evaluar sobre una versión nueva.
+\end{abstract}
+\maketitle
+\section{Introducción}
+Verificar una afirmación implica responder dos preguntas distintas. La primera es qué se puede concluir de ella a partir del texto disponible. La segunda es dónde está el pasaje que permite comprobar esa conclusión. Cuando Wikipedia cambia, la primera respuesta muchas veces se mantiene, pero la segunda no: una oración se divide en dos, se mueve a otra sección o desaparece cuando alguien reorganiza el artículo. Si seguimos usando su posición original como referencia, terminamos penalizando a un sistema por un cambio editorial y no por un error de verificación.
+
+Partimos de FEVER, un conjunto de 185.445 afirmaciones con tres veredictos posibles y evidencia anotada sobre Wikipedia en inglés \cite{thorne-etal-2018-fever}. Esas anotaciones corresponden a la versión de junio de 2017. Nosotros tomamos una edición mucho más reciente de la misma enciclopedia y mantuvimos el idioma de las afirmaciones y de las fuentes, para no cambiar la tarea original. La pregunta concreta es si una configuración moderna aumenta la proporción de afirmaciones que reciben a la vez el veredicto correcto y un conjunto suficiente de oraciones que lo justifique.
+
+El trabajo hace tres aportes. Primero, identificamos cada oración con una clave que incluye el volcado, la página y la revisión, de modo que otra persona pueda recuperar exactamente el mismo texto. Segundo, todos los modelos buscan en un mismo índice, mientras que la referencia se construyó con una búsqueda más amplia sobre el volcado completo. Tercero, comparamos las configuraciones con resultados emparejados por afirmación y medimos cuánto depende el resultado de que la evidencia esté disponible. Las conclusiones se refieren a la verificación dentro de la colección que definimos para este estudio, no a toda Wikipedia.
+\section{Trabajo relacionado}
+Thorne et al. reportaron una exactitud del 50,91\% al clasificar afirmaciones, que bajaba al 31,87\% cuando se exigía también la evidencia correcta \cite{thorne-etal-2018-fever}. Esa brecha muestra que dos sistemas con exactitud parecida pueden justificar sus respuestas de forma muy diferente. La tarea compartida que vino después mantuvo la exigencia de entregar el veredicto junto con sus fuentes \cite{thorne-etal-2018-fact}. Su prueba ciega usa la versión histórica de Wikipedia, así que nuestras cifras no se pueden comparar directamente con ese leaderboard: cambian el corpus, los candidatos y la referencia.
+
+La recuperación léxica de documentos tiene un antecedente directo en DrQA \cite{chen-etal-2017-reading}. Las representaciones dispersas favorecen las coincidencias poco frecuentes, algo muy útil cuando la consulta contiene nombres propios. BM25 agrega un control de saturación, de modo que repetir muchas veces una palabra en un documento no aumenta sin límite su puntaje \cite{Robertson_2009}. En verificación, sin embargo, una coincidencia de título vale menos de lo que parece, porque muchas personas, películas y lugares comparten nombre. Por eso tratamos por separado la búsqueda de páginas y la decisión sobre qué oraciones sustentan la afirmación.
+
+Los sistemas que verifican con varias oraciones pueden combinar hechos que están en artículos distintos \cite{hanselowski-etal-2018-ukp,Nie_2019}. Esto importa porque un clasificador puede reconocer la relación cuando recibe los dos hechos necesarios y fallar si el recuperador solo le entrega uno. Schuster et al. mostraron además que los verificadores pueden aprender regularidades superficiales del texto de las afirmaciones, sin leer la evidencia \cite{schuster-etal-2019-towards}. Por esa razón incluimos un control que solo ve la afirmación y evaluamos aparte el clasificador con evidencia de referencia.
+\section{Datos}
+Las afirmaciones de entrenamiento y desarrollo vienen de FEVER, y conservamos tanto el texto original como el identificador entero. En la referencia histórica, cada oración se identifica por el título de su página y su posición en el archivo de FEVER. En la colección actualizada, en cambio, la unidad es una oración de prosa de una revisión concreta. Su clave registra el volcado, el identificador numérico de la página, la revisión y la posición de la oración contada desde cero. Así, dos oraciones idénticas que aparecen en revisiones diferentes tienen claves distintas.
+\input{sections/corpus}
+\input{sections/piloto}
+\section{Metodología}
+\subsection{Muestreo y anotación}
+Congelamos 300 afirmaciones del conjunto de desarrollo: 100 para calibración y 200 para evaluación. El piloto usó otros 30 casos. Para estratificar la muestra usamos la etiqueta histórica, que era la única disponible en ese momento. La etiqueta final se decide con las fuentes de 2026 y puede ser distinta, de modo que no suponemos que las proporciones originales se mantengan después de adjudicar. El identificador nos permite comparar las dos versiones de cada afirmación.
+
+La revisión de las 300 afirmaciones estuvo a cargo de Astra, un sistema automático que propuso la etiqueta y la evidencia de cada caso y lo adjudicó. Claude Opus 5.5 revisó 53 casos (16 de calibración y 37 de evaluación): los 41 que Astra no pudo resolver, 38 por ambigüedad y 3 por problemas de extracción, y, como control, una muestra de 12 afirmaciones elegidas al azar entre las que Astra había marcado NOT ENOUGH INFO. En la muestra confirmó ocho y en cuatro pidió ampliar la búsqueda, por lo que esas cuatro pasaron a excluidas junto con las 41. Se ocultaron los veredictos históricos y las predicciones al revisar las afirmaciones. Para cada caso se buscaron entidades, variantes del título y atributos que pudieran apoyar o contradecir la proposición. Guardamos el texto de cada oración elegida junto con su clave y distinguimos entre pasajes diagnósticos y grupos de evidencia suficiente. Las proposiciones con referentes irresolubles permanecen abiertas. Esta forma de revisión permite reconstruir decisiones concretas pero carece de una medida de acuerdo entre dos anotadores humanos independientes.
+
+\input{sections/modelos}
+\subsection{Evaluación}
+Para la afirmación $i$, sean $G_i$ los grupos alternativos de evidencia válida y $P_i$ las primeras cinco oraciones distintas que predice el sistema. Cada grupo contiene todas las oraciones necesarias para una justificación. Una predicción sobre una afirmación verificable suma un punto cuando acierta la clase y existe algún $g\in G_i$ tal que $g\subseteq P_i$. Para la clase de información insuficiente basta con acertar el veredicto, y un caso sin predicción vale cero. Como el denominador incluye solo las afirmaciones adjudicadas, reportamos también cuántas quedaron fuera y por qué.
+
+Como métricas secundarias usamos el macro-F1, que promedia el F1 de las tres clases con el mismo peso, y la exactitud, que pondera igual cada caso. Ninguna de las dos exige evidencia, a diferencia del puntaje FEVER. Esto significa que un sistema puede acertar la clase gracias a una regularidad del lenguaje y aun así sacar cero en el puntaje estricto. Para comparar dos sistemas calculamos, afirmación por afirmación, la diferencia entre sus indicadores binarios. Al remuestrear mantenemos juntos los dos resultados de cada ejemplo, porque construir muestras independientes por sistema ignoraría que ambos se evaluaron sobre las mismas afirmaciones.
+\input{sections/medicion}
+\section{Resultados}
+\input{sections/diagnostico}
+\input{sections/control}
+\input{sections/evaluacion}
+\input{sections/analisis_final}
+\section{Discusión}
+La referencia actualizada y el índice de los sistemas no cubren lo mismo, y esto fue una decisión de diseño. Quien anota puede encontrar una fuente que ningún recuperador tuvo la oportunidad de consultar. Gracias a eso podemos reconocer afirmaciones que sí son verificables en el volcado, pero también ponemos un techo al desempeño de cualquier sistema limitado a los prefijos. Por eso sería un error atribuir cada fallo al clasificador.
+
+La falta de evidencia tiene varias causas que se pueden observar por separado. A veces se identifica a la persona pero no se encuentra el atributo; otras veces aparecen dos obras con el mismo nombre, o el fragmento recuperado solo respalda una parte de la afirmación. Si se mezclan todas estas situaciones, la clase de información insuficiente sale favorecida de forma artificial. Cuando ni siquiera estaba claro a qué obra se refería la afirmación, dejamos el caso sin adjudicar. En los demás documentamos las fuentes y las alternativas que se consultaron, para que otra persona pueda revisar cada decisión.
+
+\input{sections/exclusiones}
+\input{sections/casos_piloto}
+\input{sections/interpretacion}
+\subsection{Limitaciones}
+Reunimos aquí las limitaciones que condicionan la lectura de los resultados. La más importante es la cobertura del índice: los sistemas buscaron en prefijos del volcado, y solo en seis de las 140 afirmaciones verificables estaba completo algún grupo de evidencia. Por eso el resultado principal mide sobre todo la capacidad de clasificar con evidencia incompleta, y no cómo rendirían los mismos componentes buscando en toda Wikipedia.
+
+La referencia tiene sus propios límites. No medimos el acuerdo entre dos anotadores humanos independientes, y 33 de los 200 casos de evaluación quedaron fuera del denominador. Además, las métricas de recuperación solo reconocen los grupos registrados, de modo que una oración suficiente que no se incluyó en la referencia cuenta como fallo. La muestra se balanceó según la etiqueta histórica, lo que también limita la generalización a otras distribuciones de afirmaciones.
+
+Algunas comparaciones admiten más de una explicación. Que M1 casi iguale en macro-F1 al moderno sin leer evidencia muestra que las afirmaciones traen señales aprovechables, pero no dice qué rasgos usó ni si existen fuera de FEVER. La desventaja de M3 frente a M2 equiparado depende también de cómo se ajustó la red y de la muestra usada. Y el reporte histórico de 1.600 casos se usó para diagnosticar el primer ajuste de M4, así que no es una estimación independiente de su generalización.
+
+\subsection{Consideraciones éticas}
+El veredicto que produce el sistema describe la relación entre una afirmación y la prosa de una edición específica de Wikipedia, no la verdad del mundo. Esto pesa sobre todo en las biografías, que con frecuencia omiten ocupaciones, afiliaciones u otras características de una persona. Que la búsqueda no encuentre un atributo no basta para refutar una afirmación sobre alguien, y por eso esos casos requieren especial cuidado. Dejamos identificadas las revisiones y sus fechas para que cualquier error se pueda rastrear y corregir. Por último, las afirmaciones de FEVER fueron redactadas para el dataset y nuestra muestra se seleccionó por clase histórica, así que los resultados no se trasladan directamente a afirmaciones espontáneas ni a decisiones que afecten a personas.
+\section{Conclusiones y trabajo futuro}
+En las condiciones de este estudio, el sistema moderno obtuvo 15 aciertos estrictos netos más que el clásico sobre 167 afirmaciones. De esos 15, 14 corresponden a la clase de información insuficiente y uno a las afirmaciones apoyadas. Ningún sistema completó una refutación con evidencia válida, y ambos fallaron en 144 casos. El resultado respalda una diferencia favorable al moderno en la muestra adjudicada, pero también deja claro que el índice tiene muy poco alcance para justificar veredictos verificables. La comparación histórica muestra cuánto cambia el desempeño de un mismo verificador cuando cambia la evidencia que recibe. El piloto, por su parte, muestra que trasladar las claves de oración de una versión a otra dejaría por fuera justificaciones cuyo contenido sigue siendo válido. Vemos dos extensiones concretas: indexar la colección completa con la misma regla de segmentación y repetir la recuperación con las configuraciones congeladas, y obtener una segunda lectura humana independiente para estimar qué decisiones de la referencia son más inciertas.
+
+Para decidir cuál experimento hacer primero, la auditoría de cobertura da un criterio claro. Solo en seis de las 140 afirmaciones verificables el índice contenía todas las páginas de algún grupo adjudicado. Reordenar las oraciones ayudó a conservar cinco de esos seis grupos entre los primeros cinco candidatos, pero ningún reordenamiento puede recuperar un documento que no está en el índice. Si ampliamos la colección y mantenemos fijos los pesos, los límites de candidatos y las 167 afirmaciones, podremos medir qué parte del déficit se debe a esa restricción. Repetir el diagnóstico mostraría si el siguiente cuello de botella está en elegir páginas, ordenar oraciones o clasificar.
+
+La referencia también se puede mejorar por partes. En las verificables, valdría la pena revisar si las fuentes que propusieron los sistemas son justificaciones alternativas válidas y reportarlas en una puntuación separada. En las excluidas, documentar qué información resolvería la ambigüedad separaría los casos que necesitan contexto del autor de los que solo necesitan un mejor extractor.
+\clearpage
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+\end{document}

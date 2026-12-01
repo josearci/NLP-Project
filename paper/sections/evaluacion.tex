@@ -1,0 +1,55 @@
+\subsection{Comparación principal en Wikipedia de 2026}
+Primero elegimos el sistema clásico usando solo la partición de calibración. De sus 100 afirmaciones, 88 recibieron un veredicto. Con el mismo selector léxico y el mismo verificador M2, R1 tuvo cuatro aciertos estrictos de FEVER, R2 seis y R3 siete. Como R3 obtuvo el mejor puntaje, quedó fijado como recuperador del sistema clásico. Que esos siete aciertos de calibración coincidan con el número de aciertos que el clásico obtuvo después en evaluación es pura casualidad.
+
+En evaluación se adjudicaron 167 de los 200 ejemplos seleccionados (83,5\%). El clásico acertó 7 de 167 (4,19\%) y el moderno 22 de 167 (13,17\%), una diferencia de 8,98 puntos porcentuales. Con 10.000 remuestreos emparejados y semilla 42, el intervalo de confianza del 95\% va de 4,79 a 13,77 puntos. Este intervalo describe la variación sobre las afirmaciones adjudicadas.
+
+\begin{table}[tb]
+\caption{Resultados estrictos emparejados en la reserva de 2026. Cada afirmación se cuenta una sola vez.}
+\label{tab:pares}\centering
+\begin{tabular}{lrrr}\toprule
+ & Moderno falla & Moderno acierta & Total\\\midrule
+Clásico falla & 144 & 16 & 160\\
+Clásico acierta & 1 & 6 & 7\\\midrule
+Total & 145 & 22 & 167\\\bottomrule
+\end{tabular}
+\end{table}
+
+La Tabla~\ref{tab:pares} muestra de dónde sale la diferencia neta de 15 aciertos: 16 casos que solo acertó el moderno menos uno que solo acertó el clásico. En 144 ejemplos fallaron los dos y en seis acertaron ambos. La mayoría de los casos, entonces, no participa en la diferencia. Los componentes modernos mejoraron el indicador agregado, pero la proporción de fallos compartidos sigue siendo muy alta.
+
+\subsection{¿Qué cambia al modificar un componente?}
+Todas las predicciones se congelaron antes de abrir la referencia. La pregunta principal se responde con la configuración que elegimos en calibración, y las comparaciones que siguen solo describen cómo se comportan otras configuraciones sobre los mismos 167 casos. Si después de ver los resultados escogiéramos la mejor de ellas como sistema principal, estaríamos usando información de la reserva para seleccionar.
+
+\begin{table}[tb]
+\caption{Ablación en R3 sobre los 167 casos adjudicados. Se cruzan dos selectores de oraciones y dos verificadores, manteniendo el mismo pool de candidatos.}
+\label{tab:ablacion}\centering\begin{tabular}{llrrr}\toprule
+Selector & Modelo & Aciertos & Exactitud & Macro-F1\\\midrule
+Léxico & M2 & 7 & 0,461 & 0,391\\
+BGE & M2 & 16 & 0,485 & 0,454\\
+Léxico & M4 & 20 & 0,455 & 0,457\\
+BGE & M4 & 22 & 0,515 & 0,509\\\bottomrule\end{tabular}
+\end{table}
+
+Según la Tabla~\ref{tab:ablacion}, si dejamos fijo M2 y cambiamos el selector léxico por BGE, los aciertos estrictos pasan de 7 a 16. Con M4 fijo, el mismo cambio los lleva de 20 a 22. Si en cambio dejamos fijo el selector, pasar de M2 a M4 suma 13 aciertos netos con selección léxica y seis con BGE. Es decir, lo que aporta cada componente depende del otro, y sumar los incrementos como si fueran independientes explicaría mal la mejora total.
+
+La tabla muestra también que la exactitud de etiqueta y la métrica estricta pueden ordenar los sistemas de forma distinta. Con el selector léxico, M4 tuvo más aciertos estrictos que M2 aunque su exactitud de clasificación fue un poco menor. Esto pasa porque un cambio en el tipo de errores entre clases altera cuánto pesa la exigencia de aportar una fuente. Por eso, cuando sube el puntaje FEVER agregado, hay que mirar por separado los aciertos en clases verificables y los de información insuficiente.
+
+\subsection{Tamaño del ajuste y representación}
+Los modelos supervisados no solo difieren en arquitectura, sino también en cuántos datos usaron. M2 completo se entrenó con más pares históricos que M4, mientras que M2 equiparado y M3 usaron las mismas 1.536 instancias que M4. La Tabla~\ref{tab:equip} compara las tres variantes con esa supervisión común. Como en FEVER intervienen a la vez la clasificación, la cobertura del corpus y la recuperación, estas cifras describen un sistema completo y no la capacidad de una arquitectura por sí sola.
+
+\begin{table}[tb]
+\caption{Comparación equiparada en R3. Cada celda muestra aciertos estrictos y macro-F1 entre paréntesis.}
+\label{tab:equip}\centering\begin{tabular}{lrr}\toprule
+Verificador & Selector léxico & Selector BGE\\\midrule
+M2 equiparado & 14 (0,419) & 19 (0,425)\\
+M3 GloVe & 12 (0,327) & 16 (0,350)\\
+M4 intercalado & 20 (0,457) & 22 (0,509)\\\bottomrule\end{tabular}
+\end{table}
+
+Un resultado que no esperábamos es que M2 equiparado superó en puntaje estricto a M2 completo con los dos selectores de R3. Pero reducir el entrenamiento también cambió el balance de clases, porque los 1.536 ejemplos se tomaron en cuotas iguales. Con estos datos no podemos concluir que entrenar con menos sea mejor: la distribución de las etiquetas que predice cada modelo y la poca cobertura de fuentes verificables también explican la diferencia.
+
+Cambiar R3 por R2 casi no altera varias configuraciones. Con R2, M4 llegó a 21 aciertos con cada selector, frente a 20 y 22 con R3. M3 tuvo exactamente los mismos aciertos en R2 y R3 con cada selector: 12 con el léxico y 16 con BGE. Que el número coincida no significa que acierten en los mismos casos. Además, como los dos recuperadores comparten buena parte de sus candidatos, una diferencia pequeña en el resultado final no dice mucho sobre el valor de la expansión por títulos.
+
+\subsection{Controles que solo reciben la afirmación}
+El control de mayoría predijo siempre SUPPORTS. Su exactitud fue de 0,401 y su FEVER de cero, porque no entrega evidencia. El control uniforme logró 11 aciertos estrictos y un macro-F1 de 0,379. Un sistema que nunca entrega evidencia solo puede tener aciertos estrictos cuando tanto la referencia como la predicción son NOT ENOUGH INFO. Este control pone en perspectiva los siete aciertos del clásico: elegir etiquetas al azar consiguió más.
+
+El resultado más llamativo de los controles es el de M1. Leyendo solo la afirmación, la regresión logística obtuvo una exactitud de 0,575 y un macro-F1 de 0,508, prácticamente lo mismo que el sistema moderno (0,515 y 0,509). En el indicador estricto la diferencia sí es grande: M1 acertó siete casos y el moderno 22. Esto muestra que el texto de las afirmaciones de este conjunto contiene señales que un clasificador puede aprovechar sin leer ninguna fuente, tal como advirtieron Schuster et al. \cite{schuster-etal-2019-towards}.

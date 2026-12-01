@@ -1,0 +1,37 @@
+\subsection{Diagnóstico del ajuste del verificador}
+El primer ajuste de DeBERTa falló de una manera muy visible: predijo la misma etiqueta para los 1.600 casos del reporte histórico. El conjunto de entrenamiento sí tenía 512 ejemplos por clase, pero los lotes conservaron el orden en que se llenaron las cuotas, y en las últimas 384 filas ya no quedaban ejemplos de SUPPORTS (Figura~\ref{fig:orden}). Para comprobarlo repetimos el entrenamiento con los mismos 1.536 ejemplos y los mismos pesos iniciales, con lotes de cuatro y una tasa de aprendizaje de 0,00002, pero esta vez intercalando una observación de cada clase en grupos sucesivos de tres.
+
+Con ese cambio, la variante intercalada alcanzó un macro-F1 de 0,826 al final de la época en los 400 ejemplos históricos de selección. También probamos una segunda variante con 4.608 ejemplos, lotes de ocho y una tasa de 0,00001, que obtuvo 0,791. Como en esta variante cambiamos a la vez el número de ejemplos, la tasa y el tamaño del lote, su resultado solo dice algo sobre esa combinación. Para la evaluación sobre Wikipedia de 2026 fijamos el checkpoint de la primera variante antes de abrir la referencia adjudicada.
+
+En el reporte histórico de desarrollo, el verificador elegido obtuvo un macro-F1 de 0,812 con evidencia de referencia y de 0,490 con evidencia recuperada. Es una caída de 0,322 con los mismos pesos, lo que muestra lo mucho que depende el modelo de la evidencia que recibe. Hay que aclarar que estos 1.600 casos ya se habían usado para diagnosticar el primer ajuste, así que no sirven como estimación independiente de generalización.
+\subsection{Controles sin evidencia y comparación de representaciones}
+La Tabla~\ref{tab:historicos} usa los mismos 1.600 identificadores. El modelo mayoritario tuvo una exactitud de 0,534, porque la etiqueta más frecuente en entrenamiento también domina este lote. Su macro-F1, en cambio, fue de 0,232, y por eso incluimos también la línea uniforme como referencia de lo que significa discriminar entre tres etiquetas. La regresión que solo ve la afirmación mostró que agregar parámetros y rasgos de texto no basta para superar en exactitud al control mayoritario con esta distribución de clases.
+
+\begin{table}[ht]
+\caption{Control histórico de desarrollo con 1.600 ejemplos. La columna de contexto usa una vista que prioriza la evidencia de referencia.}
+\label{tab:historicos}\centering\begin{tabular}{lrr}\toprule
+Configuración & Macro-F1 contexto & Recuperado\\\midrule
+M2 completo & 0,516 & 0,422\\
+M2 equiparado & 0,523 & 0,454\\
+M3 GloVe & 0,378 & 0,345\\
+M4 inicial & 0,232 & 0,232\\
+M4 intercalado & 0,812 & 0,490\\
+\bottomrule\end{tabular}
+\end{table}
+
+La comparación más justa entre representaciones es la de M2 equiparado, M3 y M4 intercalado, porque los tres se entrenaron con los mismos 1.536 ejemplos. Con evidencia recuperada, M4 supera a M2 equiparado por solo 0,036 de macro-F1, pero con el contexto de referencia la ventaja sube a 0,289. Es decir, cuánto gana el modelo más potente depende de qué información le entregamos. Esto tiene una consecuencia práctica a la hora de invertir cómputo: un clasificador más grande rinde poco si la evidencia suficiente ya se quedó fuera del conjunto que recibe.
+
+M3 cubrió con su vocabulario el 98,8\% de los tokens de las afirmaciones de entrenamiento y el 99,6\% de los textos de evidencia. Aun así, con evidencia de referencia su macro-F1 quedó por debajo del de M2 equiparado. Una explicación posible es que al promediar vectores dos palabras aportan lo mismo aunque cambien de orden en la oración.
+
+\begin{figure}[tb]
+\centering\includegraphics[width=\linewidth]{figures/orden.pdf}
+\caption{Composición del primer ajuste de M4, respetando el orden real de los ejemplos. Cada bloque suma 192 filas.}
+\label{fig:orden}
+\Description{Barras apiladas por clase. Las dos últimas barras carecen de ejemplos de SUPPORTS.}
+\end{figure}
+\subsection{¿En qué casos se pierde la información del contexto?}
+Con el grupo histórico de 1.600 podemos separar, dentro de cada clase verificable, los casos en que el recuperador propuso todas las oraciones de un grupo anotado de aquellos en que dejó alguna por fuera. En las 190 refutaciones con el grupo ausente, M4 acertó 175 etiquetas cuando priorizamos el contexto de referencia y solo 50 cuando recibió el contexto recuperado. En las 164 con el grupo presente pasó de 146 a 111. Con las afirmaciones apoyadas el patrón es parecido: entre las 387 con grupo ausente los aciertos bajaron de 347 a 53, y entre las 468 con grupo presente bajaron de 422 a 314.
+
+Estas dos caídas se leen de forma distinta. La caída en los grupos ausentes mide cuánto sufre el verificador cuando se reemplaza la evidencia suficiente por texto solo relacionado. La que se mantiene con los grupos presentes indica que el orden y los distractores también influyen. Un clasificador que recibe una sola secuencia concatenada tiene que encontrar la relación importante entre otras oraciones, y por el límite de tokens una oración al final del contexto puede quedar menos accesible que la misma oración en la primera posición.
+
+En los 391 casos históricos con información insuficiente, las dos vistas tienen el mismo texto por diseño, y el modelo acertó 255 en ambas. Esto funciona como una comprobación interna: si los resultados hubieran cambiado al evaluar la misma entrada con el mismo checkpoint, habría que revisar la preparación de los datos o la reproducibilidad de la inferencia.
