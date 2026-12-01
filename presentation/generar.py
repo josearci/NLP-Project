@@ -119,14 +119,28 @@ end('Conteos de FEVER adaptado y diagnóstico separado de clasificación con evi
 R=json.loads((ROOT/'artifacts/exploratorio/titulos/metricas.json').read_text())['evaluation']
 D=R['R4_bge_M4_orden_menos_R3_bge_M4_orden']
 title('Con la Wikipedia completa, el moderno llega a 72')
-for y,label,k,col in [(375,'Clásico, índice parcial','R3_lexico_M2',muted),(325,'Moderno, índice parcial','R3_bge_M4_orden',muted),(275,'Clásico, Wikipedia completa','R4_lexico_M2',teal),(225,'Moderno, Wikipedia completa','R4_bge_M4_orden',teal)]:
+clases=[('SUPPORTS','Sustentadas',teal,'#FFFFFF'),('REFUTES','Refutadas',navy,'#FFFFFF'),('NOT ENOUGH INFO','Información insuficiente','#B8C2C6',navy)]
+px=400/50*100/n  # ancho de un acierto; la escala llega a 50 %
+for y,label,k in [(387,'Clásico, índice parcial','R3_lexico_M2'),(341,'Moderno, índice parcial','R3_bge_M4_orden'),(295,'Clásico, Wikipedia completa','R4_lexico_M2'),(249,'Moderno, Wikipedia completa','R4_bge_M4_orden')]:
     text(55,y,label,20,bold=True)
-    pct=R['fever'][k]*100
-    pdf.setFillColor(colors.HexColor(col));pdf.rect(370,y-5,pct/50*400,26,fill=1,stroke=0)
-    text(380+pct/50*400,y,f'{R["aciertos"][k]}/{n}  ({num(pct)} %)',20,bold=True)
-text(55,150,'Mismos modelos: solo cambia dónde se buscan las páginas.',25,teal,True)
+    x=370
+    for clase,_,col,tinta in clases:
+        w=R['aciertos_por_clase'][k][clase]*px
+        pdf.setFillColor(colors.HexColor(col));pdf.rect(x,y-5,w,26,fill=1,stroke=0)
+        if w>=18:
+            pdf.setFillColor(colors.HexColor(tinta));pdf.setFont('Helvetica-Bold',14)
+            pdf.drawCentredString(x+w/2,y+3,str(R['aciertos_por_clase'][k][clase]))
+        x+=w
+    text(x+10,y,f'{R["aciertos"][k]}/{n}  ({num(R["fever"][k]*100)} %)',20,bold=True)
+x=370
+for _,nombre,col,_ in clases:
+    pdf.setFillColor(colors.HexColor(col));pdf.rect(x,205,14,14,fill=1,stroke=0)
+    text(x+20,207,nombre,15)
+    x+=38+pdf.stringWidth(nombre,'Helvetica',15)
+con=lambda k:sum(R['aciertos_por_clase'][k][c] for c in ['SUPPORTS','REFUTES'])
+text(55,150,f'Aciertos del moderno con evidencia completa: de {con("R3_bge_M4_orden")} a {con("R4_bge_M4_orden")}.',25,teal,True)
 text(55,112,f'Casos verificables con sus páginas en el índice: de {R["grupo_paginas_R3"]} a {R["grupo_en_indice_completo"]}, sobre {R["n_verificables"]}.',22)
-text(55,78,'Análisis exploratorio posterior a la congelación. Requiere confirmarse con una reserva nueva.',20)
+text(55,78,'Mismos modelos. Análisis exploratorio posterior a la congelación; requiere una reserva nueva.',20)
 end(f'Búsqueda por título en la exportación completa (R4). Diferencia pareada del moderno: {num(D["pp"])} pp (IC del 95 %: {num(D["IC95_pp"][0])} a {num(D["IC95_pp"][1])}).')
 title('Alcance de la comparación')
 block(375,'Cambio de versión',['En 39 de los 167 casos, la etiqueta adjudicada difiere de la histórica.','También cambiaron la búsqueda y la anotación entre versiones.'])
