@@ -116,11 +116,6 @@ for y,lab,k in [(309,'Información insuficiente','NOT ENOUGH INFO'),(255,'Afirma
 text(55,110,'Solo cuatro aciertos modernos incluyen evidencia completa.',25,teal,True)
 text(55,73,'Con evidencia de referencia, el macro-F1 de DeBERTa pasa de 0,509 a 0,777.',22)
 end('Conteos de FEVER adaptado y diagnóstico separado de clasificación con evidencia anotada.')
-title('Alcance de la comparación')
-block(375,'Cambio de versión',['En 39 de los 167 casos, la etiqueta adjudicada difiere de la histórica.','También cambiaron la búsqueda y la anotación entre versiones.'])
-block(240,'Cobertura del índice',['La anotación pudo consultar más páginas que los modelos. Un candidato','ausente limita lo que pueden recuperar BGE y el verificador.'])
-block(110,'Siguiente experimento',['Ampliar el índice y medir por separado la cobertura de evidencia.'])
-end('Anotación automática de Astra, revisada por Claude Opus 5.5 en 53 casos. Los 33 pendientes limitan la generalización.')
 R=json.loads((ROOT/'artifacts/exploratorio/titulos/metricas.json').read_text())['evaluation']
 D=R['R4_bge_M4_orden_menos_R3_bge_M4_orden']
 title('Con la Wikipedia completa, el moderno llega a 72')
@@ -133,4 +128,9 @@ text(55,150,'Mismos modelos: solo cambia dónde se buscan las páginas.',25,teal
 text(55,112,f'Casos verificables con sus páginas en el índice: de {R["grupo_paginas_R3"]} a {R["grupo_en_indice_completo"]}, sobre {R["n_verificables"]}.',22)
 text(55,78,'Análisis exploratorio posterior a la congelación. Requiere confirmarse con una reserva nueva.',20)
 end(f'Búsqueda por título en la exportación completa (R4). Diferencia pareada del moderno: {num(D["pp"])} pp (IC del 95 %: {num(D["IC95_pp"][0])} a {num(D["IC95_pp"][1])}).')
+title('Alcance de la comparación')
+block(375,'Cambio de versión',['En 39 de los 167 casos, la etiqueta adjudicada difiere de la histórica.','También cambiaron la búsqueda y la anotación entre versiones.'])
+block(240,'Cobertura del índice',['La anotación pudo consultar más páginas que los modelos. Un candidato','ausente limita lo que pueden recuperar BGE y el verificador.'])
+block(110,'Siguiente paso',['Confirmar la mejora con una reserva nueva y mejorar la elección de páginas.'])
+end('Anotación automática de Astra, revisada por Claude Opus 5.5 en 53 casos. Los 33 pendientes limitan la generalización.')
 pdf.save()
