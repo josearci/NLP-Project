@@ -1,0 +1,44 @@
+\subsection{Análisis exploratorio: búsqueda por título en la Wikipedia completa (R4)}
+\label{sec:r4}
+Después de congelar la comparación principal quisimos medir cuánto del déficit se debía a la cobertura del índice. Este análisis es posterior a la congelación y no reemplaza la comparación principal: no cambia la selección del clásico, las predicciones ciegas ni las métricas anteriores. Indexamos por título las 19.304.708 páginas del espacio principal del volcado completo, de las cuales 7.246.296 son artículos y el resto redirecciones. Comprobamos la huella SHA-256 de los 19 archivos y que la segmentación coincidiera con el catálogo de oraciones del estudio.
+
+El nuevo recuperador, R4, aplica la misma regla de títulos de R3 (n-gramas de hasta ocho palabras y redirecciones), pero sobre todo el volcado (Figura~\ref{fig:r4}). Para los n-gramas en mayúscula agrega hasta tres páginas con desambiguador, como \textit{Philomena (film)}, y completa el presupuesto de 20 páginas con la lista original de R3. El selector léxico de 100 oraciones, BGE y los verificadores M2 y M4 son los mismos de la comparación principal. No reentrenamos ningún modelo ni ajustamos parámetros sobre la referencia.
+
+\begin{figure}[htb]
+\centering
+\input{figures/r4}
+\caption{Regla de búsqueda de R4. Los ejemplos vienen de los candidatos guardados en \texttt{principal300\_R4.jsonl}.}
+\label{fig:r4}
+\end{figure}
+
+\begin{table}[htb]
+\caption{Análisis exploratorio en los 167 casos adjudicados de evaluación. Aciertos estrictos totales y por clase.}
+\label{tab:r4}\centering
+\begin{tabular}{lrrrr}\toprule
+Sistema & FEVER & SUPPORTS & REFUTES & NEI\\\midrule
+R3, léxico, M2 (clásico) & 7 & 3/67 & 0/73 & 4/27\\
+R4, léxico, M2 & 37 & 20/67 & 9/73 & 8/27\\
+R3, BGE, M4 (moderno) & 22 & 4/67 & 0/73 & 18/27\\
+R4, BGE, M4 & 72 & 34/67 & 29/73 & 9/27\\\bottomrule
+\end{tabular}
+\end{table}
+
+Con R4, el sistema moderno acertó 72 de 167 afirmaciones (43,11\%), frente a 22 (13,17\%) con R3 (Tabla~\ref{tab:r4} y Figura~\ref{fig:aciertos}). La diferencia emparejada fue de 29,94 puntos porcentuales (IC del 95\% de 20,96 a 38,32, con 10.000 remuestreos y semilla 42). Hubo 62 aciertos exclusivos de R4 y 12 de R3. Con el clásico, la diferencia fue de 17,96 puntos (IC de 11,98 a 24,55). En calibración, el moderno pasó de 16 a 40 aciertos sobre 88. A diferencia de la comparación principal, aquí la mejora viene de las clases verificables: entre las 140 afirmaciones con evidencia, el moderno pasó de cuatro a 63 aciertos. Los aciertos NEI bajaron de 18 a 9 porque, con evidencia disponible, M4 se abstuvo con menos frecuencia.
+
+\begin{figure}[htb]
+\centering
+\input{figures/aciertos}
+\caption{Aciertos estrictos por clase en los 167 casos de evaluación. Entre paréntesis, SUPPORTS + REFUTES + NEI.}
+\label{fig:aciertos}
+\end{figure}
+
+La cobertura documental pasó de 6 a 140 grupos con todas sus páginas en el índice, pero el déficit que queda se reparte entre las etapas (Figura~\ref{fig:embudo}). Las 20 páginas recuperadas contenían algún grupo completo en 109 casos, el conjunto de 100 oraciones en 88 y las cinco primeras de BGE en 78. Después de ampliar el índice, entonces, el mayor límite pasa a ser la elección de páginas, seguida del preselector léxico y de la clasificación.
+
+\begin{figure}[htb]
+\centering
+\input{figures/embudo}
+\caption{Casos verificables de evaluación (140) que conservan un grupo de evidencia completo en cada etapa del sistema moderno.}
+\label{fig:embudo}
+\end{figure}
+
+Tres condiciones limitan esta lectura. R4 se definió después de conocer la auditoría de cobertura y se ejecutó una sola vez, sin la protección de una reserva ciega. La referencia se construyó buscando entidades y variantes de título, lo que puede favorecer a un recuperador basado en títulos. Por último, BGE y M4 se ejecutaron en una GPU NVIDIA y no en el equipo original; al repetir en ese dispositivo los candidatos congelados de R3 obtuvimos las mismas 300 etiquetas y listas de evidencia que en las predicciones ciegas.

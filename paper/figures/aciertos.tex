@@ -1,0 +1,24 @@
+% Figura 4: aciertos estrictos por clase en los 167 casos de evaluación.
+% Fuente: artifacts/exploratorio/titulos/metricas.json (aciertos_por_clase).
+\begin{tikzpicture}[font=\footnotesize, x=.095cm, y=.62cm]
+\foreach \fila/\nombre/\s/\r/\n in {
+  3/{R3, léxico, M2 (clásico)}/3/0/4,
+  2/{R3, BGE, M4 (moderno)}/4/0/18,
+  1/{R4, léxico, M2}/20/9/8,
+  0/{R4, BGE, M4}/34/29/9} {
+  \pgfmathsetmacro{\sr}{\s+\r}
+  \pgfmathsetmacro{\tot}{\s+\r+\n}
+  \node[anchor=east] at (-1,\fila) {\nombre};
+  \fill[cSup] (0,\fila-.3) rectangle (\s,\fila+.3);
+  \fill[cRef] (\s,\fila-.3) rectangle (\sr,\fila+.3);
+  \fill[cNei] (\sr,\fila-.3) rectangle (\tot,\fila+.3);
+  \node[anchor=west] at (\tot+1,\fila) {\textbf{\pgfmathprintnumber[precision=0]{\tot}}\; (\s\,+\,\r\,+\,\n)};
+}
+\draw[black!60] (0,-.55) -- (0,3.55);
+% Leyenda
+\begin{scope}[shift={(0,-1.05)}]
+\fill[cSup] (0,-.14) rectangle (3,.14); \node[anchor=west] at (3.5,0) {SUPPORTS};
+\fill[cRef] (24,-.14) rectangle (27,.14); \node[anchor=west] at (27.5,0) {REFUTES};
+\fill[cNei] (46,-.14) rectangle (49,.14); \node[anchor=west] at (49.5,0) {NEI};
+\end{scope}
+\end{tikzpicture}

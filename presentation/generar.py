@@ -121,4 +121,16 @@ block(375,'Cambio de versión',['En 39 de los 167 casos, la etiqueta adjudicada 
 block(240,'Cobertura del índice',['La anotación pudo consultar más páginas que los modelos. Un candidato','ausente limita lo que pueden recuperar BGE y el verificador.'])
 block(110,'Siguiente experimento',['Ampliar el índice y medir por separado la cobertura de evidencia.'])
 end('Anotación automática de Astra, revisada por Claude Opus 5.5 en 53 casos. Los 33 pendientes limitan la generalización.')
+R=json.loads((ROOT/'artifacts/exploratorio/titulos/metricas.json').read_text())['evaluation']
+D=R['R4_bge_M4_orden_menos_R3_bge_M4_orden']
+title('Con la Wikipedia completa, el moderno llega a 72')
+for y,label,k,col in [(375,'Clásico, índice parcial','R3_lexico_M2',muted),(325,'Moderno, índice parcial','R3_bge_M4_orden',muted),(275,'Clásico, Wikipedia completa','R4_lexico_M2',teal),(225,'Moderno, Wikipedia completa','R4_bge_M4_orden',teal)]:
+    text(55,y,label,20,bold=True)
+    pct=R['fever'][k]*100
+    pdf.setFillColor(colors.HexColor(col));pdf.rect(370,y-5,pct/50*400,26,fill=1,stroke=0)
+    text(380+pct/50*400,y,f'{R["aciertos"][k]}/{n}  ({num(pct)} %)',20,bold=True)
+text(55,150,'Mismos modelos: solo cambia dónde se buscan las páginas.',25,teal,True)
+text(55,112,f'Casos verificables con sus páginas en el índice: de {R["grupo_paginas_R3"]} a {R["grupo_en_indice_completo"]}, sobre {R["n_verificables"]}.',22)
+text(55,78,'Análisis exploratorio posterior a la congelación. Requiere confirmarse con una reserva nueva.',20)
+end(f'Búsqueda por título en la exportación completa (R4). Diferencia pareada del moderno: {num(D["pp"])} pp (IC del 95 %: {num(D["IC95_pp"][0])} a {num(D["IC95_pp"][1])}).')
 pdf.save()

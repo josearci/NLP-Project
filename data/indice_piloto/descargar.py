@@ -30,7 +30,7 @@ def descargar(fragmento):
         temporal = Path(tmp.name)
     try:
         subprocess.run(["curl", "-fsSL", "--retry", "2", "--range", f"0-{n-1}",
-                        "--max-filesize", str(n), "--max-time", "90", "-o", str(temporal),
+                        "--max-filesize", str(n), "--max-time", "900", "-o", str(temporal),
                         BASE + nombre], check=True)
         if not comprobar(temporal, fragmento):
             raise ValueError(f"El prefijo difiere del manifiesto para {nombre}")

@@ -17,6 +17,8 @@ Usamos 300 afirmaciones: 100 de calibración (para elegir el sistema clásico) y
 
 **Resultado principal:** sobre 167 casos adjudicados de evaluación, el clásico acertó 7 (4,19 %) y el moderno 22 (13,17 %). La diferencia es de 8,98 puntos (IC del 95 %: 4,79 a 13,77). Los otros 33 casos se excluyeron porque eran ambiguos o no se pudo resolver su evidencia; cada uno tiene su motivo registrado. Casi toda la mejora está en la clase NOT ENOUGH INFO, y solo 6 de 140 afirmaciones verificables tenían su evidencia dentro del índice. Los detalles están en el artículo.
 
+**Análisis exploratorio (R4), posterior a la congelación:** para medir cuánto pesa la cobertura del índice, R4 busca por título en el volcado completo (19.304.708 páginas) y deja igual el resto del sistema y los verificadores. Con R4, el moderno pasa de 22 a 72 aciertos sobre los mismos 167 casos (43,11 %; diferencia de 29,94 puntos, IC del 95 %: 20,96 a 38,32) y el clásico de 7 a 37. No reemplaza la comparación principal. [Resultados, límites y reproducción](artifacts/exploratorio/titulos/README.md)
+
 ## Entregables
 
 | Qué | Dónde |
@@ -33,6 +35,7 @@ Usamos 300 afirmaciones: 100 de calibración (para elegir el sistema clásico) y
 | --- | --- |
 | `notebooks/` | Los cinco notebooks, ya ejecutados con sus salidas |
 | `src/` | Código de recuperación, verificación y evaluación |
+| `src/exploratorio/`, `artifacts/exploratorio/titulos/` | Código, predicciones y métricas del análisis exploratorio R4 |
 | `data/raw/fever`, `data/processed/fever` | Datos originales de FEVER, particiones y caracterización |
 | `data/anotaciones`, `data/gold` | Selección de afirmaciones, revisiones y anotaciones finales (calibración y evaluación) |
 | `data/indice_piloto`, `data/consulta_principal` | Scripts para construir el índice y la caché de consulta del volcado |
@@ -46,7 +49,7 @@ Algunas de estas carpetas (por ejemplo `data/raw`, `models` y las predicciones) 
 
 ## Hardware y tiempos
 
-Todo se corrió en un **Mac M4 Pro con 48 GiB de memoria unificada** (macOS, Python 3.12). Los modelos neuronales usaron la GPU del Mac (Metal/MPS); la evaluación corre en CPU. No usamos nube.
+Todo se corrió en un **Mac M4 Pro con 48 GiB de memoria unificada** (macOS, Python 3.12). Los modelos neuronales usaron la GPU del Mac (Metal/MPS); la evaluación corre en CPU. No usamos nube. La única excepción es el análisis exploratorio R4, que se corrió en un equipo con una GPU NVIDIA RTX 3080 Ti.
 
 | Paso | Tiempo aproximado |
 | --- | --- |
@@ -54,6 +57,7 @@ Todo se corrió en un **Mac M4 Pro con 48 GiB de memoria unificada** (macOS, Pyt
 | Recuperación léxica de las 300 afirmaciones (TF-IDF / BM25 / BM25 + títulos) | 8,5 s / 26,7 s / 27,2 s |
 | Reranking con BGE (31.198 pares) | 6 min |
 | Ajuste e inferencia de DeBERTa (corrida de 1.536 ejemplos) | 3,5 min |
+| R4 (exploratorio): índice completo por título / recuperación de las 300 / BGE de dos conjuntos de candidatos | 17 min / 17,5 s / 157 s |
 
 No hace falta volver a entrenar: los pesos están en `datos.zip`.
 
@@ -96,7 +100,7 @@ python src/evaluacion/evaluar_reserva.py evaluar data/gold/evaluation.jsonl arti
 | 2 | `02_protocolo.ipynb` | Calcula qué diferencia se puede detectar según el tamaño de la muestra |
 | 3 | `03_recuperacion.ipynb` | Recuperadores R1, R2, R3 y reranking con BGE |
 | 4 | `04_verificacion.ipynb` | Controles sin evidencia, M2, M3 y DeBERTa |
-| 5 | `05_evaluacion.ipynb` | Resultados finales, control 2017, diagnóstico y calibración |
+| 5 | `05_evaluacion.ipynb` | Resultados finales, control 2017, diagnóstico, calibración y análisis exploratorio R4 |
 
 Los notebooks ya están ejecutados. Para volver a correrlos hay que construir primero el índice y descargar BGE:
 
@@ -151,6 +155,15 @@ python data/consulta_principal/preparar.py
 ```
 
 Para guardar por separado los 19 XML originales con sus hashes: `python deliverables/recursos.py enwiki`. Para regenerar el wikitext de las revisiones citadas: `python deliverables/extraer_revisiones.py`.
+
+**Repetir el análisis exploratorio R4** (requiere unos 80 GB libres; `datos.zip` ya trae los candidatos de R3, los pesos de M2 y M4, las anotaciones y los resultados de R4, y solo hay que descargar el volcado y BGE; los detalles están en `artifacts/exploratorio/titulos/README.md`):
+
+```sh
+python deliverables/recursos.py enwiki     # 19 archivos, 46,6 GB, con SHA-256 verificado
+python deliverables/recursos.py bge
+python src/exploratorio/indice_completo.py data/raw/enwiki indice_completo.sqlite
+python src/exploratorio/titulos.py indice_completo.sqlite models/base/bge
+```
 
 **Volver a armar el paquete:** `python deliverables/empaquetar.py`. El archivo `manifests/contenido_zip.json` registra el SHA-256 de cada archivo del ZIP.
 

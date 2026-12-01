@@ -1,0 +1,16 @@
+% Figura: regla de búsqueda de R4 con ejemplos tomados de principal300_R4.jsonl.
+\begin{tikzpicture}[font=\footnotesize, >=Stealth,
+  paso/.style={draw=black!55, rounded corners=2pt, align=center, inner sep=3pt,
+    text width=.2\linewidth, minimum height=1.25cm},
+  ej/.style={align=center, text width=.215\linewidth, font=\scriptsize, text=black!75},
+  flecha/.style={->, line width=.6pt, black!60}]
+\node[paso] (a) {\textbf{1. Fragmentos}\\de 8 a 1 palabras};
+\node[paso, right=.35cm of a] (b) {\textbf{2. Título exacto}\\o redirección};
+\node[paso, right=.35cm of b] (c) {\textbf{3. Variantes}\\con paréntesis (máx.\ 3)};
+\node[paso, right=.35cm of c, fill=cR3!25] (d) {\textbf{4. Relleno}\\lista de R3, hasta 20};
+\foreach \x/\y in {a/b,b/c,c/d} \draw[flecha] (\x) -- (\y);
+\node[ej, below=.12cm of a] {«volcanic island»,\\«Therasia», «Visayas»};
+\node[ej, below=.12cm of b] {\emph{Volcanic island},\\\emph{Therasia}, \emph{Visayas}};
+\node[ej, below=.12cm of c] {«Fantastic Four» añade\\\emph{Fantastic Four (2005 film)}};
+\node[ej, below=.12cm of d] {\emph{Archipelago}\\y otras de R3};
+\end{tikzpicture}

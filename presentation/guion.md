@@ -1,6 +1,6 @@
 # Guion para la presentación
 
-Duración prevista de 6 a 7 minutos, con pausas para leer la gráfica y la tabla. Cada intervención corresponde a una diapositiva del PDF.
+Duración prevista de 7 a 8 minutos, con pausas para leer la gráfica y la tabla. Cada intervención corresponde a una diapositiva del PDF.
 
 ## Ivan David Suarez Ruiz · 0:00–2:00
 
@@ -14,10 +14,12 @@ Duración prevista de 6 a 7 minutos, con pausas para leer la gráfica y la tabla
 
 **4. Qué cuenta como un acierto.** Supongamos que una referencia requiere dos oraciones, una para identificar a la persona y otra para establecer la fecha. Si el sistema acierta la etiqueta pero devuelve solo la fecha, obtiene cero en el indicador estricto. Si cualquiera de los grupos de evidencia aceptados aparece completo entre las cinco primeras oraciones, el caso cuenta como acierto siempre que la etiqueta coincida. Para información insuficiente, o NEI, basta la etiqueta correcta. Esta diferencia importa al interpretar los resultados. En calibración se resolvieron 88 de cien casos. En evaluación se resolvieron 167 de doscientos. Ambos sistemas se puntúan exactamente sobre esos mismos 167 casos. Los restantes quedan visibles en los datos y fuera del denominador.
 
-## Jose Arciniegas Polanco · 4:00–6:30
+## Jose Arciniegas Polanco · 4:00–7:30
 
 **5. El sistema moderno logró más aciertos.** El clásico acertó siete casos y el moderno veintidós. Son, respectivamente, 4,2 y 13,2 por ciento. La diferencia es de aproximadamente nueve puntos porcentuales. Para estimar su incertidumbre remuestreamos diez mil veces las afirmaciones, conservando juntos los dos resultados de cada una. El intervalo del 95 por ciento va de 4,8 a 13,8 puntos. En dieciséis casos acertó únicamente el moderno y en uno acertó únicamente el clásico.
 
 **6. La mejora se concentra en información insuficiente.** De los veintidós aciertos modernos, dieciocho corresponden a NEI. Los cuatro restantes son afirmaciones sustentadas con evidencia completa. En el clásico la distribución fue de cuatro y tres, respectivamente. Ninguno de los sistemas consiguió un acierto estricto en las afirmaciones refutadas. Por eso, aunque mejora el indicador conjunto, el incremento proporciona poca evidencia de que se hayan recuperado más justificaciones completas. En una prueba adicional entregamos al verificador la evidencia anotada. Para DeBERTa, el macro-F1 de clasificación pasó de 0,509 con evidencia recuperada a 0,777 con evidencia de referencia. Esta prueba separa el veredicto final de la búsqueda, y ayuda a explicar por qué el acceso a evidencia adecuada merece más atención.
 
 **7. Alcance de la comparación.** En 39 de los 167 casos la etiqueta de 2026 difiere de la histórica. Conviene interpretar ese dato con cuidado porque también cambiaron la búsqueda y el procedimiento de anotación. La nueva referencia la elaboró Astra, un sistema automático, y Claude Opus 5.5 revisó los casos que Astra no pudo resolver y una muestra de control. Además, quedaron 33 casos pendientes. Como siguiente experimento ampliaríamos el índice manteniendo fijas las afirmaciones y las anotaciones. Mediríamos primero cuántos grupos completos llegan al conjunto de candidatos y, después, cuántos conserva el selector. Así podríamos distinguir mejor las pérdidas de cobertura de los errores del verificador.
+
+**8. Con la Wikipedia completa, el moderno llega a 72.** Para medir cuánto pesaba la cobertura hicimos un análisis adicional, posterior a la congelación. En la comparación principal, el índice contenía las páginas necesarias en solo seis de los 140 casos verificables. Construimos entonces un índice por título con toda la Wikipedia, más de siete millones de artículos, y repetimos la búsqueda sin cambiar ningún modelo. El sistema moderno pasó de 22 a 72 aciertos, es decir, de 13,2 a 43,1 por ciento. El clásico pasó de 7 a 37. Esta vez la mejora viene de las afirmaciones sustentadas y refutadas, que son las que exigen evidencia. La conclusión es que la búsqueda limitaba el resultado mucho más que el verificador.

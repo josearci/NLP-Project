@@ -1,0 +1,178 @@
+{
+  "calibration": {
+    "n": 88,
+    "n_verificables": 63,
+    "aciertos": {
+      "R3_lexico_M2": 7,
+      "R3_bge_M4_orden": 16,
+      "R3_bge_M4_orden_cuda": 16,
+      "R4_lexico_M2": 19,
+      "R4_bge_M4_orden": 40
+    },
+    "fever": {
+      "R3_lexico_M2": 0.07954545454545454,
+      "R3_bge_M4_orden": 0.18181818181818182,
+      "R3_bge_M4_orden_cuda": 0.18181818181818182,
+      "R4_lexico_M2": 0.2159090909090909,
+      "R4_bge_M4_orden": 0.45454545454545453
+    },
+    "etiqueta": {
+      "R3_lexico_M2": 0.5113636363636364,
+      "R3_bge_M4_orden": 0.5,
+      "R3_bge_M4_orden_cuda": 0.5,
+      "R4_lexico_M2": 0.5340909090909091,
+      "R4_bge_M4_orden": 0.6704545454545454
+    },
+    "aciertos_por_clase": {
+      "R3_lexico_M2": {
+        "SUPPORTS": 1,
+        "REFUTES": 0,
+        "NOT ENOUGH INFO": 6
+      },
+      "R3_bge_M4_orden": {
+        "SUPPORTS": 0,
+        "REFUTES": 0,
+        "NOT ENOUGH INFO": 16
+      },
+      "R3_bge_M4_orden_cuda": {
+        "SUPPORTS": 0,
+        "REFUTES": 0,
+        "NOT ENOUGH INFO": 16
+      },
+      "R4_lexico_M2": {
+        "SUPPORTS": 12,
+        "REFUTES": 2,
+        "NOT ENOUGH INFO": 5
+      },
+      "R4_bge_M4_orden": {
+        "SUPPORTS": 22,
+        "REFUTES": 8,
+        "NOT ENOUGH INFO": 10
+      }
+    },
+    "n_por_clase": {
+      "SUPPORTS": 36,
+      "REFUTES": 27,
+      "NOT ENOUGH INFO": 25
+    },
+    "grupo_en_indice_completo": 63,
+    "grupo_paginas_R3": 2,
+    "grupo_pool100_R3": 2,
+    "grupo_top5_R3": 1,
+    "grupo_paginas_R4": 46,
+    "grupo_pool100_R4": 39,
+    "grupo_top5_R4": 32,
+    "R4_bge_M4_orden_menos_R3_bge_M4_orden": {
+      "pp": 27.27272727272727,
+      "IC95_pp": [
+        13.636363636363635,
+        40.909090909090914
+      ],
+      "solo_a": 34,
+      "solo_b": 10
+    },
+    "R4_lexico_M2_menos_R3_lexico_M2": {
+      "pp": 13.636363636363635,
+      "IC95_pp": [
+        4.545454545454546,
+        23.863636363636363
+      ],
+      "solo_a": 16,
+      "solo_b": 4
+    }
+  },
+  "evaluation": {
+    "n": 167,
+    "n_verificables": 140,
+    "aciertos": {
+      "R3_lexico_M2": 7,
+      "R3_bge_M4_orden": 22,
+      "R3_bge_M4_orden_cuda": 22,
+      "R4_lexico_M2": 37,
+      "R4_bge_M4_orden": 72
+    },
+    "fever": {
+      "R3_lexico_M2": 0.041916167664670656,
+      "R3_bge_M4_orden": 0.1317365269461078,
+      "R3_bge_M4_orden_cuda": 0.1317365269461078,
+      "R4_lexico_M2": 0.2215568862275449,
+      "R4_bge_M4_orden": 0.4311377245508982
+    },
+    "etiqueta": {
+      "R3_lexico_M2": 0.46107784431137727,
+      "R3_bge_M4_orden": 0.5149700598802395,
+      "R3_bge_M4_orden_cuda": 0.5149700598802395,
+      "R4_lexico_M2": 0.5508982035928144,
+      "R4_bge_M4_orden": 0.6347305389221557
+    },
+    "aciertos_por_clase": {
+      "R3_lexico_M2": {
+        "SUPPORTS": 3,
+        "REFUTES": 0,
+        "NOT ENOUGH INFO": 4
+      },
+      "R3_bge_M4_orden": {
+        "SUPPORTS": 4,
+        "REFUTES": 0,
+        "NOT ENOUGH INFO": 18
+      },
+      "R3_bge_M4_orden_cuda": {
+        "SUPPORTS": 4,
+        "REFUTES": 0,
+        "NOT ENOUGH INFO": 18
+      },
+      "R4_lexico_M2": {
+        "SUPPORTS": 20,
+        "REFUTES": 9,
+        "NOT ENOUGH INFO": 8
+      },
+      "R4_bge_M4_orden": {
+        "SUPPORTS": 34,
+        "REFUTES": 29,
+        "NOT ENOUGH INFO": 9
+      }
+    },
+    "n_por_clase": {
+      "SUPPORTS": 67,
+      "REFUTES": 73,
+      "NOT ENOUGH INFO": 27
+    },
+    "grupo_en_indice_completo": 140,
+    "grupo_paginas_R3": 6,
+    "grupo_pool100_R3": 6,
+    "grupo_top5_R3": 5,
+    "grupo_paginas_R4": 109,
+    "grupo_pool100_R4": 88,
+    "grupo_top5_R4": 78,
+    "R4_bge_M4_orden_menos_R3_bge_M4_orden": {
+      "pp": 29.94011976047904,
+      "IC95_pp": [
+        20.958083832335326,
+        38.32335329341318
+      ],
+      "solo_a": 62,
+      "solo_b": 12
+    },
+    "R4_lexico_M2_menos_R3_lexico_M2": {
+      "pp": 17.964071856287426,
+      "IC95_pp": [
+        11.976047904191617,
+        24.550898203592812
+      ],
+      "solo_a": 33,
+      "solo_b": 3
+    }
+  },
+  "control_cuda": {
+    "misma_etiqueta": 300,
+    "misma_evidencia": 300,
+    "n": 300
+  },
+  "tiempos_s": {
+    "recuperacion_R4": 17.511262939000062,
+    "bge": 157.37512361300014
+  },
+  "pares_bge_R4": 30000,
+  "dispositivo": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3080 Ti"
+}

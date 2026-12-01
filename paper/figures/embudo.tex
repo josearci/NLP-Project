@@ -1,0 +1,21 @@
+% Figura 5: embudo de evidencia en los 140 casos verificables de evaluación.
+% Fuente: artifacts/exploratorio/titulos/metricas.json (grupo_*), sistema moderno.
+\begin{tikzpicture}[font=\footnotesize, x=.047cm, y=.8cm]
+\foreach \fila/\nombre/\a/\b in {
+  4/{Páginas en el índice}/6/140,
+  3/{Entre las 20 páginas recuperadas}/6/109,
+  2/{Entre las 100 oraciones}/6/88,
+  1/{Entre las 5 oraciones de BGE}/5/78,
+  0/{Acierto estricto}/4/63} {
+  \node[anchor=east] at (-2,\fila) {\nombre};
+  \fill[cR3] (0,\fila+.02) rectangle (\a,\fila+.32);
+  \fill[cR4] (0,\fila-.32) rectangle (\b,\fila-.02);
+  \node[anchor=west] at (\a+1,\fila+.17) {\a};
+  \node[anchor=west] at (\b+1,\fila-.17) {\b};
+}
+\draw[black!60] (0,-.5) -- (0,4.5);
+\begin{scope}[shift={(0,-.95)}]
+\fill[cR3] (0,-.12) rectangle (6,.12); \node[anchor=west] at (7,0) {R3 (índice parcial)};
+\fill[cR4] (60,-.12) rectangle (66,.12); \node[anchor=west] at (67,0) {R4 (Wikipedia completa)};
+\end{scope}
+\end{tikzpicture}
